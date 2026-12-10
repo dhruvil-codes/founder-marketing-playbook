@@ -1,0 +1,18 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local agent tooling caches
+.agents/
+.claude/
+skills-lock.json
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+_verify_*.png
+.env
+.env.*
