@@ -5,7 +5,7 @@ description: "Matches any SaaS, mobile app, or dev tool to a 2-channel acquisiti
 
 # Channel Stack & Budget Matcher
 
-Read `data/stats.json` and `data/stories.json` when available before recommending channels.
+Read `data/stats.json` and `data/stories.json` in this skill's folder before recommending channels.
 
 ## Step 1: Classify Access Path (4 Ways Into Any Channel)
 Every channel falls into one of four access paths:

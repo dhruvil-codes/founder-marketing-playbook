@@ -5,7 +5,7 @@ description: "Drafts, rewrites, and scores X posts and X Articles against live x
 
 # X Algorithm Post & Article Scorer
 
-Always read `data/x_algorithm_and_formats.json` when available in the workspace.
+Always read `data/x_algorithm_and_formats.json` in this skill's folder before scoring.
 
 ## Live `xai-org/x-algorithm` Weights (Dec 2026)
 - **Positive:** Share via copy link (`+20.0`), Reply to mutual follow (`+20.0` = `+5.0` base + `+15.0` mutual boost), Reply / Quote / DM share (`+5.0`), Follow (`+4.0`), General share (`+2.12`), Repost (`+1.0`), Like (`+0.71`), Click dwell (`+0.385` continuous).

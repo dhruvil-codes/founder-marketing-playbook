@@ -8,7 +8,7 @@ description: "Scaffolds the 3-layer AI Marketing Operating System inside any rep
 Use this skill when a founder wants their coding agent (Claude Code, Cursor, Codex, or Factory Droid) to operate as a compounding Marketing Engineer instead of generating generic one-off prompts.
 
 ## Layer 1: 7-File Business Context (+ Decision Log)
-Create a `marketing/` (or `context/`) folder in the project repo using `context-template/`:
+Create a `marketing/` (or `context/`) folder in the project repo, copying the starter files from this skill's `templates/` folder:
 1. `product.md` — features, pricing, limitations, core differentiator
 2. `customers.md` — exact ICP, pains, objections, current alternatives, exact buyer quotes
 3. `positioning.md` — category owned and `product/skills x growing niche = pocket`
@@ -18,8 +18,8 @@ Create a `marketing/` (or `context/`) folder in the project repo using `context-
 7. `experiments.md` — active tests, hypotheses, results, winners, kills
 8. `decisions.md` — log of *why* campaigns, channels, or copy angles were approved or rejected
 
-## Layer 2: Empirical Decision Layer (This Repo)
-Keep `SKILL.md` (or `skills/*`) and `data/` (`stats.json`, `stories.json`, `x_algorithm_and_formats.json`) accessible so every plan is grounded in documented founder benchmarks, `$0-$30K/mo` pricing bands, outlier multiple rules, and live `xai-org/x-algorithm` weights.
+## Layer 2: Empirical Decision Layer (founder-marketing-playbook skills)
+Install the six skills from this repo (`npx skills add dhruvil-codes/founder-marketing-playbook`). The bundled `data/` folders (`stats.json`, `stories.json`, `x_algorithm_and_formats.json`) ground every plan in documented founder benchmarks, `$0-$30K/mo` pricing bands, outlier multiple rules, and live `xai-org/x-algorithm` weights.
 
 ## Layer 3: 53 Specialist Execution Skills
 Install Corey Haines' MIT-licensed library in one command:

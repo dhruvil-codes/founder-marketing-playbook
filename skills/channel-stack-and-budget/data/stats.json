@@ -1,0 +1,614 @@
+{
+  "generated_at": "2026-12-10",
+  "total_cases": 132,
+  "multi_channel_pct": 77.3,
+  "avg_channels": 3.03,
+  "startup_types": {
+    "B2B": {
+      "count": 65,
+      "share_pct": 49.2,
+      "channels": {
+        "X / Build in Public": {
+          "count": 20,
+          "pct": 30.8
+        },
+        "Reddit & Niche Communities": {
+          "count": 33,
+          "pct": 50.8
+        },
+        "Short-form Video (TikTok/Reels/Shorts)": {
+          "count": 10,
+          "pct": 15.4
+        },
+        "Paid Ads": {
+          "count": 21,
+          "pct": 32.3
+        },
+        "SEO & Free Tools": {
+          "count": 22,
+          "pct": 33.8
+        },
+        "Influencers / Affiliates / Partnerships": {
+          "count": 13,
+          "pct": 20
+        },
+        "Product-Led / Viral Loop": {
+          "count": 13,
+          "pct": 20
+        },
+        "Onboarding / Pricing / Conversion Tweak": {
+          "count": 14,
+          "pct": 21.5
+        },
+        "Cold Outreach (Email/DM)": {
+          "count": 15,
+          "pct": 23.1
+        },
+        "GitHub / Hacker News / Dev Communities": {
+          "count": 1,
+          "pct": 1.5
+        },
+        "YouTube / Long-form Content": {
+          "count": 16,
+          "pct": 24.6
+        },
+        "App Store / Marketplace SEO": {
+          "count": 3,
+          "pct": 4.6
+        }
+      }
+    },
+    "B2C": {
+      "count": 58,
+      "share_pct": 43.9,
+      "channels": {
+        "X / Build in Public": {
+          "count": 20,
+          "pct": 34.5
+        },
+        "Reddit & Niche Communities": {
+          "count": 20,
+          "pct": 34.5
+        },
+        "Short-form Video (TikTok/Reels/Shorts)": {
+          "count": 30,
+          "pct": 51.7
+        },
+        "Paid Ads": {
+          "count": 14,
+          "pct": 24.1
+        },
+        "SEO & Free Tools": {
+          "count": 9,
+          "pct": 15.5
+        },
+        "Influencers / Affiliates / Partnerships": {
+          "count": 14,
+          "pct": 24.1
+        },
+        "Product-Led / Viral Loop": {
+          "count": 7,
+          "pct": 12.1
+        },
+        "Onboarding / Pricing / Conversion Tweak": {
+          "count": 10,
+          "pct": 17.2
+        },
+        "Cold Outreach (Email/DM)": {
+          "count": 2,
+          "pct": 3.4
+        },
+        "GitHub / Hacker News / Dev Communities": {
+          "count": 0,
+          "pct": 0
+        },
+        "YouTube / Long-form Content": {
+          "count": 13,
+          "pct": 22.4
+        },
+        "App Store / Marketplace SEO": {
+          "count": 11,
+          "pct": 19
+        }
+      }
+    },
+    "Dev Tool": {
+      "count": 5,
+      "share_pct": 3.8,
+      "channels": {
+        "X / Build in Public": {
+          "count": 3,
+          "pct": 60
+        },
+        "Reddit & Niche Communities": {
+          "count": 2,
+          "pct": 40
+        },
+        "Short-form Video (TikTok/Reels/Shorts)": {
+          "count": 0,
+          "pct": 0
+        },
+        "Paid Ads": {
+          "count": 0,
+          "pct": 0
+        },
+        "SEO & Free Tools": {
+          "count": 2,
+          "pct": 40
+        },
+        "Influencers / Affiliates / Partnerships": {
+          "count": 2,
+          "pct": 40
+        },
+        "Product-Led / Viral Loop": {
+          "count": 3,
+          "pct": 60
+        },
+        "Onboarding / Pricing / Conversion Tweak": {
+          "count": 0,
+          "pct": 0
+        },
+        "Cold Outreach (Email/DM)": {
+          "count": 0,
+          "pct": 0
+        },
+        "GitHub / Hacker News / Dev Communities": {
+          "count": 2,
+          "pct": 40
+        },
+        "YouTube / Long-form Content": {
+          "count": 1,
+          "pct": 20
+        },
+        "App Store / Marketplace SEO": {
+          "count": 0,
+          "pct": 0
+        }
+      }
+    },
+    "Open Source": {
+      "count": 4,
+      "share_pct": 3,
+      "channels": {
+        "X / Build in Public": {
+          "count": 2,
+          "pct": 50
+        },
+        "Reddit & Niche Communities": {
+          "count": 4,
+          "pct": 100
+        },
+        "Short-form Video (TikTok/Reels/Shorts)": {
+          "count": 0,
+          "pct": 0
+        },
+        "Paid Ads": {
+          "count": 1,
+          "pct": 25
+        },
+        "SEO & Free Tools": {
+          "count": 3,
+          "pct": 75
+        },
+        "Influencers / Affiliates / Partnerships": {
+          "count": 1,
+          "pct": 25
+        },
+        "Product-Led / Viral Loop": {
+          "count": 1,
+          "pct": 25
+        },
+        "Onboarding / Pricing / Conversion Tweak": {
+          "count": 0,
+          "pct": 0
+        },
+        "Cold Outreach (Email/DM)": {
+          "count": 1,
+          "pct": 25
+        },
+        "GitHub / Hacker News / Dev Communities": {
+          "count": 2,
+          "pct": 50
+        },
+        "YouTube / Long-form Content": {
+          "count": 1,
+          "pct": 25
+        },
+        "App Store / Marketplace SEO": {
+          "count": 0,
+          "pct": 0
+        }
+      }
+    }
+  },
+  "overall_channels": [
+    {
+      "name": "Reddit & Niche Communities",
+      "count": 59,
+      "pct": 44.7
+    },
+    {
+      "name": "X / Build in Public",
+      "count": 45,
+      "pct": 34.1
+    },
+    {
+      "name": "Short-form Video (TikTok/Reels/Shorts)",
+      "count": 40,
+      "pct": 30.3
+    },
+    {
+      "name": "Paid Ads",
+      "count": 36,
+      "pct": 27.3
+    },
+    {
+      "name": "SEO & Free Tools",
+      "count": 36,
+      "pct": 27.3
+    },
+    {
+      "name": "YouTube / Long-form Content",
+      "count": 31,
+      "pct": 23.5
+    },
+    {
+      "name": "Influencers / Affiliates / Partnerships",
+      "count": 30,
+      "pct": 22.7
+    },
+    {
+      "name": "Product-Led / Viral Loop",
+      "count": 24,
+      "pct": 18.2
+    },
+    {
+      "name": "Onboarding / Pricing / Conversion Tweak",
+      "count": 24,
+      "pct": 18.2
+    },
+    {
+      "name": "LinkedIn Content",
+      "count": 23,
+      "pct": 17.4
+    },
+    {
+      "name": "Cold Outreach (Email/DM)",
+      "count": 18,
+      "pct": 13.6
+    },
+    {
+      "name": "Product Hunt / Directories",
+      "count": 15,
+      "pct": 11.4
+    },
+    {
+      "name": "App Store / Marketplace SEO",
+      "count": 14,
+      "pct": 10.6
+    },
+    {
+      "name": "GitHub / Hacker News / Dev Communities",
+      "count": 5,
+      "pct": 3.8
+    }
+  ],
+  "x_algorithm": {
+    "date_cited": "December 3, 2026",
+    "positive_weights": [
+      {
+        "signal": "Share via copy link",
+        "weight": 20,
+        "meaning": "Largest positive weight in the table."
+      },
+      {
+        "signal": "Reply",
+        "weight": 5,
+        "meaning": "The base reply weight."
+      },
+      {
+        "signal": "Reply, mutual-follow boost",
+        "weight": 15,
+        "meaning": "Added to the reply weight on original posts from mutual follows, making the total 20.0."
+      },
+      {
+        "signal": "Quote",
+        "weight": 5
+      },
+      {
+        "signal": "Share via DM",
+        "weight": 5
+      },
+      {
+        "signal": "Follow author",
+        "weight": 4
+      },
+      {
+        "signal": "Share",
+        "weight": 2.118
+      },
+      {
+        "signal": "Repost",
+        "weight": 1
+      },
+      {
+        "signal": "Like",
+        "weight": 0.708
+      },
+      {
+        "signal": "Click dwell time (continuous)",
+        "weight": 0.385,
+        "meaning": "Multiplies a predicted time, not a probability."
+      },
+      {
+        "signal": "Click",
+        "weight": 0.274
+      },
+      {
+        "signal": "Open link",
+        "weight": 0.2
+      },
+      {
+        "signal": "Dwell",
+        "weight": 0.05
+      },
+      {
+        "signal": "Photo expand",
+        "weight": 0.05
+      },
+      {
+        "signal": "Click on the quoted post",
+        "weight": 0.05
+      },
+      {
+        "signal": "Post unexplored",
+        "weight": 0.015,
+        "meaning": "Applied to posts from accounts you follow only."
+      },
+      {
+        "signal": "Dwell time (continuous)",
+        "weight": 0.0075,
+        "meaning": "Multiplies a predicted time, not a probability."
+      },
+      {
+        "signal": "Video open",
+        "weight": 0,
+        "meaning": "A zero weight means the prediction is computed but adds nothing to the score."
+      },
+      {
+        "signal": "Video quality view",
+        "weight": 0,
+        "meaning": "A zero weight means the prediction is computed but adds nothing to the score."
+      },
+      {
+        "signal": "Quoted video quality view",
+        "weight": 0,
+        "meaning": "A zero weight means the prediction is computed but adds nothing to the score."
+      },
+      {
+        "signal": "Profile click",
+        "weight": 0,
+        "meaning": "A zero weight means the prediction is computed but adds nothing to the score."
+      },
+      {
+        "signal": "Post video",
+        "weight": 0,
+        "meaning": "A zero weight means the prediction is computed but adds nothing to the score."
+      },
+      {
+        "signal": "Grok analyze",
+        "weight": 0,
+        "meaning": "A zero weight means the prediction is computed but adds nothing to the score."
+      },
+      {
+        "signal": "Completion",
+        "weight": 0,
+        "meaning": "Only for videos longer than 30 seconds; a zero weight means the prediction is computed but adds nothing to the score."
+      },
+      {
+        "signal": "Dwell, mutual-follow boost",
+        "weight": 0,
+        "meaning": "Tested in July 2026, but not shipped more broadly."
+      }
+    ],
+    "negative_weights": [
+      {
+        "signal": "Not dwelled (scrolled past)",
+        "weight": -0.02
+      },
+      {
+        "signal": "Block author",
+        "weight": -31.2
+      },
+      {
+        "signal": "Not interested",
+        "weight": -55.72
+      },
+      {
+        "signal": "Mute author",
+        "weight": -58.8
+      },
+      {
+        "signal": "Report",
+        "weight": -234
+      }
+    ],
+    "key_takeaways": [
+      "The final score sums each action's weight multiplied by the predicted probability of that action; weights are not counts of past engagements.",
+      "Share via copy link (20.0) is the largest positive weight. Reply, quote, and share via DM each have a base weight of 5.0.",
+      "A reply to an original post from someone you mutually follow receives an added 15.0 boost, for a total reply weight of 20.0.",
+      "Report has the largest-magnitude negative weight at −234.0, followed by mute author (−58.8), not interested (−55.72), block author (−31.2), and not dwelled (−0.02).",
+      "The claim that one report cancels 468 likes is incorrect: weights multiply predicted probabilities, and the baseline probability of a report is more than 1000 times lower than that of a like.",
+      "Directly navigating to a post, including through group-chat coordination, has no ranking impact; engagement must occur on a post served in Home Timeline.",
+      "Positive score totals are shifted above zero, while negative totals are squeezed into a band below positive-scoring posts."
+    ]
+  },
+  "build_in_public_study": {
+    "sample_size": "1,209 public posts from 15 build-in-public creators on X, posted between 2024 and September 2026. Engagement-rate comparisons used 1,188 tweets with 1,000+ views; length-multiple comparisons used 1,181 tweets. Sample was selected from creators’ highest-liked posts.",
+    "format_performance": [
+      {
+        "format_or_factor": "Outlier rates",
+        "metric_or_multiplier": "5x+: 9.1% (110/1,209); 10x+: 3.6% (43/1,209)",
+        "detail": "Compared with each creator’s own median likes."
+      },
+      {
+        "format_or_factor": "Top individual outliers",
+        "metric_or_multiplier": "842x (3,370 likes); 799x (107,856 likes); 266x (155,964 likes)",
+        "detail": "Largest three; personal/off-topic stories or reaction. Product-related examples reached 138x and 124x."
+      },
+      {
+        "format_or_factor": "Text-only",
+        "metric_or_multiplier": "1.60% median engagement rate",
+        "detail": "Engagement rate is likes plus bookmarks divided by views."
+      },
+      {
+        "format_or_factor": "Image",
+        "metric_or_multiplier": "1.39% median engagement rate",
+        "detail": "60.5% of 10x+ outliers carried an image versus 64.5% of other tweets."
+      },
+      {
+        "format_or_factor": "Video",
+        "metric_or_multiplier": "1.28% median engagement rate; 0.39% bookmarks per view",
+        "detail": "Highest bookmarks per view; 10 of 43 outliers had video."
+      },
+      {
+        "format_or_factor": "Quote tweets",
+        "metric_or_multiplier": "1.01% median engagement rate"
+      },
+      {
+        "format_or_factor": "Format relative to average format multiple",
+        "metric_or_multiplier": "Video +9%; text-only +3%; image -6%; quote tweet -25%",
+        "detail": "Median engagement-rate multiple relative to average across formats."
+      },
+      {
+        "format_or_factor": "Tweet length: under 60 characters",
+        "metric_or_multiplier": "1.24% median engagement rate; 0–60 characters +5% baseline multiple (1.05x)"
+      },
+      {
+        "format_or_factor": "Tweet length: 60–140 characters",
+        "metric_or_multiplier": "1.38% median engagement rate; chart bucket 60–120 characters +3% baseline multiple",
+        "detail": "Narrative engagement-rate bucket is 60–140 characters; chart multiple bucket is 60–120."
+      },
+      {
+        "format_or_factor": "Tweet length: 140–280 characters",
+        "metric_or_multiplier": "1.54% median engagement rate",
+        "detail": "Highest engagement-rate range; recommended shape is a hook plus 2–4 short lines."
+      },
+      {
+        "format_or_factor": "Tweet length: 120–200 characters",
+        "metric_or_multiplier": "+1% baseline multiple",
+        "detail": "Chart’s length buckets differ from the engagement-rate ranges."
+      },
+      {
+        "format_or_factor": "Tweet length: 200–280 characters",
+        "metric_or_multiplier": "-3% baseline multiple"
+      },
+      {
+        "format_or_factor": "Tweet length: over 280 characters",
+        "metric_or_multiplier": "1.16% median engagement rate; 1.36x baseline median multiple (+36%)",
+        "detail": "Highest median multiple by length, but lower engagement rate."
+      },
+      {
+        "format_or_factor": "Posting weekday",
+        "metric_or_multiplier": "Thursday: 25.6% of outliers vs 14.9% of all core tweets (+10.7 percentage points)",
+        "detail": "Monday -3.0pp; Tuesday +0.9pp; Wednesday -0.6pp; Friday +1.7pp; Saturday -5.4pp; Sunday -4.2pp. n=43 outliers."
+      },
+      {
+        "format_or_factor": "Hook: lowercase opening",
+        "metric_or_multiplier": "12% of outliers vs 27% of other tweets",
+        "detail": "43 outliers compared with 1,099 other tweets."
+      },
+      {
+        "format_or_factor": "Hook: mentions dollar figure",
+        "metric_or_multiplier": "26% vs 21%",
+        "detail": "Outliers versus other tweets."
+      },
+      {
+        "format_or_factor": "Hook: colon-led list or folder-tree",
+        "metric_or_multiplier": "19% vs 16%",
+        "detail": "Outliers versus other tweets."
+      },
+      {
+        "format_or_factor": "Hook: starts with bare number",
+        "metric_or_multiplier": "0% vs 4%",
+        "detail": "Outliers versus other tweets."
+      },
+      {
+        "format_or_factor": "System map pattern",
+        "metric_or_multiplier": "4.87x",
+        "detail": "7 tweets across 3 creators."
+      },
+      {
+        "format_or_factor": "Launch post pattern",
+        "metric_or_multiplier": "2.62x",
+        "detail": "22 tweets across 8 creators."
+      },
+      {
+        "format_or_factor": "Reply-gate pattern",
+        "metric_or_multiplier": "2.03x",
+        "detail": "7 tweets across 4 creators."
+      },
+      {
+        "format_or_factor": "Image-only caption pattern",
+        "metric_or_multiplier": "1.94x"
+      },
+      {
+        "format_or_factor": "Exit or acquisition pattern",
+        "metric_or_multiplier": "1.94x"
+      },
+      {
+        "format_or_factor": "Save-list pattern",
+        "metric_or_multiplier": "1.66x baseline median multiple; 1.84% bookmark rate; 2.69% median engagement rate",
+        "detail": "74 tweets across 11 of 15 creators; best bookmark rate among patterns."
+      },
+      {
+        "format_or_factor": "Curator pattern",
+        "metric_or_multiplier": "1.33x"
+      },
+      {
+        "format_or_factor": "Meme or POV pattern",
+        "metric_or_multiplier": "1.22x"
+      },
+      {
+        "format_or_factor": "Milestone timeline pattern",
+        "metric_or_multiplier": "1.15x"
+      },
+      {
+        "format_or_factor": "Claude or AI tool pattern",
+        "metric_or_multiplier": "1.01x"
+      },
+      {
+        "format_or_factor": "Contrarian one-liner pattern",
+        "metric_or_multiplier": "0.99x"
+      },
+      {
+        "format_or_factor": "Scarcity price pattern",
+        "metric_or_multiplier": "0.98x"
+      },
+      {
+        "format_or_factor": "SEO tactic pattern",
+        "metric_or_multiplier": "0.81x"
+      },
+      {
+        "format_or_factor": "Question pattern",
+        "metric_or_multiplier": "0.80x"
+      },
+      {
+        "format_or_factor": "Repeated hook examples",
+        "metric_or_multiplier": "4.9% engagement rate; 738 bookmarks; 29x; 1,699 bookmarks and 4% engagement rate; 50x",
+        "detail": "Five attributed opener templates: scarce-resource list; subscription cancellation/tool replacement; indie-hacking revenue; tool doing work while author does something else; business-idea discovery."
+      }
+    ],
+    "key_findings": [
+      "The study analyzed 1,209 posts from 15 creators, posted 2024–September 2026; all baseline multiples compare posts with the individual creator’s own median.",
+      "Only 3.6% (43/1,209) reached 10x or more their creator’s median likes; 9.1% (110/1,209) reached 5x or more. The sample was already skewed toward creators’ better-performing posts.",
+      "The top three posts reached 842x, 799x, and 266x their creators’ medians, with 3,370, 107,856, and 155,964 likes respectively. Other product-related examples reached 138x and 124x.",
+      "Text-only posts had a 1.60% median engagement rate, versus 1.39% for images, 1.28% for video, and 1.01% for quote tweets. Video produced 0.39% bookmarks per view, the highest of the formats.",
+      "For length, 140–280 characters led engagement rate at 1.54%; 60–140 had 1.38%, under 60 had 1.24%, and over 280 had 1.16%. Posts over 280 characters nevertheless had the top baseline multiple at 1.36x; 0–280-character buckets ranged from 0.97x to 1.05x.",
+      "Posting time showed little relationship to outliers. Thursday was the only notable weekday skew: 25.6% of outliers versus 14.9% of all tweets (+10.7pp). The other weekday differences ranged from -5.4pp to +1.7pp; no hour-of-day concentration was reported.",
+      "Outlier opening lines were less often lowercase (12% vs 27%), somewhat more likely to mention a dollar figure (26% vs 21%) or use a colon-led list/folder tree (19% vs 16%), and less likely to start with a bare number (0% vs 4%).",
+      "Fourteen recognizable patterns were compared, with sample sizes from 7 to 310 tweets across 15 creators. Save-lists offered the strongest combination of frequency and performance: 74 posts by 11 creators, 1.66x baseline multiple, 1.84% bookmark rate, and 2.69% median engagement rate.",
+      "System maps (4.87x), launches (2.62x), and reply-gate posts (2.03x) had higher pattern multiples than save-lists but were based on smaller samples."
+    ]
+  }
+}
