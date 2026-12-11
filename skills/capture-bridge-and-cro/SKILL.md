@@ -28,4 +28,3 @@ Never leave rented social views on the timeline:
 3. Capture an email address or product signup on delivery.
 4. In the automated welcome email, ask one question: **"What are you working on right now?"** Use replies to drive next week's content and roadmap.
 
-For deeper landing-page, paywall, or signup optimization, pair with `cro`, `signup`, `onboarding`, `paywalls`, and `churn-prevention` from `coreyhaines31/marketingskills`.

@@ -1,0 +1,2383 @@
+{
+ "description": "Synthesized go-to-market patterns from Y Combinator companies in 2023-2026 batches and public frameworks taught by YC partners. Each entry is a paraphrased summary with links to the original public sources. Outcomes are as reported by the founders or press; 'qualitative' means no measured result was found.",
+ "researched_with": "Context.dev (context.dev)",
+ "as_of": "2026-12",
+ "plays": {
+  "founder_led_sales": [
+   "Artisan AI",
+   "Campfire",
+   "Coldreach",
+   "Delve",
+   "HYBRD",
+   "Hyperbound",
+   "Infisical",
+   "Korso",
+   "Narrative",
+   "RealRoots",
+   "Resonance",
+   "Rindler",
+   "SimCare",
+   "The Token Company",
+   "Zarna"
+  ],
+  "open_source_distribution": [
+   "Browser Use",
+   "Continue",
+   "Danswer",
+   "Fern API",
+   "Greptile",
+   "Helicone",
+   "Hyprnote",
+   "Infisical",
+   "Laminar",
+   "Langfuse",
+   "LiteLLM",
+   "Mastra",
+   "Mem0",
+   "Million.js",
+   "Onlook",
+   "PearAI",
+   "Pickle",
+   "Pythagora",
+   "Reflex",
+   "Resend",
+   "Reworkd AI",
+   "SSOReady",
+   "Stack Auth",
+   "Stellon Labs",
+   "Sweep AI",
+   "Trigger.dev",
+   "Twenty",
+   "Unsloth AI",
+   "Void editor",
+   "stagewise"
+  ],
+  "community_launches": [
+   "Aqua Voice",
+   "Artisan AI",
+   "Browser Use",
+   "Canary",
+   "Continue",
+   "Creo",
+   "Danswer",
+   "Eggnog",
+   "Electric Air",
+   "Envelope Money",
+   "Greptile",
+   "Helicone",
+   "Hyprnote",
+   "Infisical",
+   "Langfuse",
+   "Mastra",
+   "Mem0",
+   "Million.js",
+   "Onlook",
+   "Pickle",
+   "Reflex",
+   "SSOReady",
+   "Sift Dev",
+   "Sitefire",
+   "Stack Auth",
+   "Stellar Sleep",
+   "Sweep AI",
+   "Syncly",
+   "Trigger.dev",
+   "Twenty"
+  ],
+  "launch_video_and_x": [
+   "Aqua Voice",
+   "BiteSight",
+   "Browser Use",
+   "Candle",
+   "Creo",
+   "Eggnog",
+   "Emergent",
+   "HarnessRouter",
+   "Infisical",
+   "Korso",
+   "Leya",
+   "Locus",
+   "Magic Patterns",
+   "Mastra",
+   "Mem0",
+   "Memory Store",
+   "Mosaic",
+   "Narrative",
+   "PearAI",
+   "Pickle",
+   "Resend",
+   "Reworkd AI",
+   "Rindler",
+   "Swerve",
+   "Wordware",
+   "Zarna"
+  ],
+  "short_form_and_creators": [
+   "BiteSight",
+   "Candle",
+   "Emergent",
+   "InstaAgent",
+   "Narrative",
+   "PearAI",
+   "Pickle",
+   "Swerve"
+  ],
+  "free_tool_or_viral_app": [
+   "Creo",
+   "General Legal",
+   "Wordware"
+  ],
+  "waitlist_and_referrals": [
+   "Creo",
+   "Eggnog",
+   "Emergent",
+   "Envelope Money",
+   "Fern API",
+   "Greenlite",
+   "HYBRD",
+   "Helios",
+   "Hyperbound",
+   "Infisical",
+   "Korso",
+   "Langfuse",
+   "Leya",
+   "LiteLLM",
+   "Mosaic",
+   "Pickle",
+   "Pocket",
+   "RealRoots",
+   "Resend",
+   "Resonance",
+   "Rindler",
+   "Stack Auth",
+   "Stellon Labs",
+   "Sweep AI",
+   "Swerve",
+   "Trigger.dev",
+   "Void editor",
+   "kapa.ai",
+   "stagewise"
+  ],
+  "pilots_and_pricing": [
+   "Artisan AI",
+   "Greptile",
+   "HYBRD",
+   "HarnessRouter",
+   "Helios",
+   "Hyprnote",
+   "Locus",
+   "Mem0",
+   "Pickle",
+   "Pythagora",
+   "Resend",
+   "SimCare",
+   "Type",
+   "Void editor",
+   "Wordware"
+  ],
+  "forward_deployed_and_services": [
+   "InstaAgent",
+   "Zarna"
+  ],
+  "yc_network_beachhead": [
+   "Conveo",
+   "Hyperbound",
+   "Spur",
+   "Wordware"
+  ],
+  "founder_content_engine": [
+   "Conveo",
+   "Eggnog",
+   "Emergent",
+   "Fern API",
+   "Greenlite",
+   "InstaAgent",
+   "Laminar",
+   "Lantern AI",
+   "Mem0",
+   "Memory Store",
+   "Million.js",
+   "Pickle",
+   "Resend",
+   "Sitefire",
+   "Trigger.dev",
+   "Unsloth AI",
+   "Void editor"
+  ],
+  "ai_search_visibility": [
+   "Sitefire",
+   "Unusual"
+  ]
+ },
+ "companies": [
+  {
+   "company": "Campfire",
+   "yc_batch": "S23",
+   "year": 2023,
+   "segment": "B2B",
+   "category": "AI-native ERP for high-growth technology companies",
+   "plays": [
+    "founder_led_sales"
+   ],
+   "tactics": [
+    "Built a working prototype in Google Sheets, put it behind a login, and rapidly sought paying customers and feedback during YC.",
+    "Targeted technology companies' specific needs as a wedge into the ERP market.",
+    "Founder stayed in founder-led sales until $1M ARR."
+   ],
+   "outcome": "First paying version was sold less than a month after starting YC; later more than doubled ARR each quarter since Q4 2024. The source identifies founder-led sales through $1M ARR as a key milestone but does not give the date of reaching it.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/library/bf-the-erp-for-the-ai-revolution-is-here"
+   ]
+  },
+  {
+   "company": "Continue",
+   "yc_batch": "S23",
+   "year": 2023,
+   "segment": "Developer-focused",
+   "category": "Open-source AI coding assistant and developer platform",
+   "plays": [
+    "open_source_distribution",
+    "community_launches"
+   ],
+   "tactics": [
+    "Introduced an open-source VS Code extension through a Show HN post, then launched Continue Hub for sharing and syncing customizable assistant configurations. The founders emphasized developer choice and custom workflows."
+   ],
+   "outcome": "In the later Launch HN post, the founders reported 25,000+ GitHub stars, 12,500+ Discord members, and hundreds of thousands of users since the 2023 Show HN.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://news.ycombinator.com/item?id=43494427"
+   ]
+  },
+  {
+   "company": "Envelope Money",
+   "yc_batch": "S23",
+   "year": 2023,
+   "segment": "B2C",
+   "category": "Personal finance",
+   "plays": [
+    "community_launches",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "After customer conversations, the founders made a mock-up and website with a waitlist, posted it in a Reddit group, and then launched a closed beta and began onboarding users."
+   ],
+   "outcome": "The founder reported nearly 1,000 waitlist signups within 24 hours of the Reddit post.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.youtube.com/watch?v=NZp5j5hvn9I"
+   ]
+  },
+  {
+   "company": "Greenlite",
+   "yc_batch": "S23",
+   "year": 2023,
+   "segment": "B2B",
+   "category": "AI for financial crime and compliance",
+   "plays": [
+    "waitlist_and_referrals",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Shared the product on the founders' LinkedIn profiles and with friends; inbound interest produced a waitlist, from which a first paying customer came."
+   ],
+   "outcome": "The founder said the first paying customer arrived on the day of the interview, about two and a half weeks after sharing the product; the company also had a waitlist.",
+   "evidence": "qualitative",
+   "source_urls": [
+    "https://www.youtube.com/watch?v=NZp5j5hvn9I"
+   ]
+  },
+  {
+   "company": "Helios",
+   "yc_batch": "S23",
+   "year": 2023,
+   "segment": "B2B",
+   "category": "Software for holiday-home operations",
+   "plays": [
+    "waitlist_and_referrals",
+    "pilots_and_pricing"
+   ],
+   "tactics": [
+    "The company launched with friends and family to test its process and pricing, then received referrals through those networks; another founder described reaching out to professional contacts who liked the idea and committed money."
+   ],
+   "outcome": "The founders reported early customers from personal and professional networks and referrals, but did not give a customer count or revenue figure.",
+   "evidence": "qualitative",
+   "source_urls": [
+    "https://www.youtube.com/watch?v=NZp5j5hvn9I"
+   ]
+  },
+  {
+   "company": "Hyperbound",
+   "yc_batch": "S23",
+   "year": 2023,
+   "segment": "B2B",
+   "category": "AI sales roleplay and training",
+   "plays": [
+    "founder_led_sales",
+    "waitlist_and_referrals",
+    "yc_network_beachhead"
+   ],
+   "tactics": [
+    "The two founders sent 25,000 LinkedIn messages for customer research.",
+    "They sold directly as founders before making their first sales hire, focused on companies with 500+ employees and at least 50 sellers, and learned to distinguish genuine buying intent from polite encouragement.",
+    "During YC, founders sent LinkedIn connection requests daily, including weekends, and manually personalized outreach to interview prospects.",
+    "They sent cold emails at high volume, then adjusted after email-domain reputation began to suffer.",
+    "They interviewed a little over 2,000 people after reaching out to 35,000, using interviews to discover market pain points rather than simply validate a fixed idea."
+   ],
+   "outcome": "The interview reports outreach to 35,000 people and completion of a little over 2,000 interviews. It also says YC batch founders asked to use the founders’ email script, prompting product development. No measurable signups, revenue, ARR, launch views, or open-source stars are established by the retrieved evidence. Current YC page describes a platform that turns ICP descriptions into interactive AI agents in under 20 minutes; no pricing details were verified.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://founderledsalesstories.substack.com/p/hyperbound-from-boba-shops-to-1m",
+    "https://www.ycombinator.com/companies/hyperbound",
+    "https://www.opensourceceo.com/p/hyperbound-unfiltered"
+   ]
+  },
+  {
+   "company": "kapa.ai",
+   "yc_batch": "S23",
+   "year": 2023,
+   "segment": "B2B",
+   "category": "AI assistants for technical content and developer support",
+   "plays": [
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "The founder said the company found its first customer through LinkedIn, then used customer conversations to understand needs and shape the solution.",
+    "YC page invited technical companies to contact the founders or request access through an early-access signup; it asked applicants to mention “YC Launch.”"
+   ],
+   "outcome": "YC described OpenAI, Airbyte, and NextJS as users. Later YC listing snippets report more than 200 companies and more than 10 million questions answered; no early signup, revenue, ARR, or launch-view numbers were found. A customer story page reports Planet Labs achieved 99.1% CSAT across 50,000+ queries, but this is a customer outcome, not an early-growth metric.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.youtube.com/watch?v=NZp5j5hvn9I",
+    "https://www.ycombinator.com/companies/kapa-ai",
+    "https://www.kapa.ai/customer-stories"
+   ]
+  },
+  {
+   "company": "Reworkd AI",
+   "yc_batch": "S23",
+   "year": 2023,
+   "segment": "B2B",
+   "category": "AI agents and web data extraction",
+   "plays": [
+    "open_source_distribution",
+    "launch_video_and_x"
+   ],
+   "tactics": [
+    "The founder described launching on Twitter; the launch drew attention and users."
+   ],
+   "outcome": "The founder reported growing from 50 to 10,000 Twitter followers, 20,000 GitHub stars, and 150,000 unique visitors per day within days of the launch.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.youtube.com/watch?v=NZp5j5hvn9I"
+   ]
+  },
+  {
+   "company": "Solve Intelligence",
+   "yc_batch": "S23",
+   "year": 2023,
+   "segment": "B2B",
+   "category": "AI software for patent attorneys",
+   "plays": [],
+   "tactics": [
+    "Posted about the company on LinkedIn during YC launch week; responded to an inbound message from an inventor, arranged a call, and demoed a locally running development environment despite the product not being publicly available."
+   ],
+   "outcome": "The inventor was described as the first person the founders sold to. The YC interview reports that more than 700 IP teams use the product, including law firms and in-house teams.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/library/lw-how-solve-intelligence-is-building-the-future-of-ai-patent-law"
+   ]
+  },
+  {
+   "company": "Stellar Sleep",
+   "yc_batch": "S23",
+   "year": 2023,
+   "segment": "B2C",
+   "category": "Consumer app; insomnia treatment",
+   "plays": [
+    "community_launches"
+   ],
+   "tactics": [
+    "Launched on Hacker News, introducing the founders and product directly to its community."
+   ],
+   "outcome": "The Launch HN post received 127 points and 152 comments. The founders stated they had helped over 10,000 patients improve their sleep permanently; the post does not attribute that total specifically to the launch.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://news.ycombinator.com/item?id=37048758"
+   ]
+  },
+  {
+   "company": "Sweep AI",
+   "yc_batch": "S23",
+   "year": 2023,
+   "segment": "Developer tool; customer focus not established by retrieved evidence",
+   "category": "AI coding assistant / AI junior developer for GitHub and JetBrains IDEs",
+   "plays": [
+    "open_source_distribution",
+    "community_launches",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Launched as a bot that turns GitHub bug reports and feature requests into pull requests; the Launch HN post invited developer feedback. The founder said it runs in GitHub and is easy to install, while self-hosting requires configuring Modal and a GitHub app.",
+    "The YC company page says the original AI junior developer reached 7.6k GitHub stars. The YC page later describes Sweep Tab for JetBrains and says the founders use it hundreds of times daily."
+   ],
+   "outcome": "7.6k GitHub stars for the original AI junior developer, according to Sweep's YC page. The founders report using Sweep Tab hundreds of times daily and a 2x productivity boost; these are founder-reported usage/productivity claims, not customer counts. No verified signups, revenue, ARR, views, pricing, or sales-motion metrics found in retrieved sources.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/sweep",
+    "https://news.ycombinator.com/item?id=36999246",
+    "https://www.linkedin.com/posts/y-combinator_launch-yc-sweep-ai-developer-that-handles-activity-7079156362970075136-uTtS",
+    "https://github.com/sweepai/sweep"
+   ]
+  },
+  {
+   "company": "Twenty",
+   "yc_batch": "S23",
+   "year": 2023,
+   "segment": "B2B",
+   "category": "Open-source CRM",
+   "plays": [
+    "open_source_distribution",
+    "community_launches"
+   ],
+   "tactics": [
+    "Posted a Launch HN announcement for its open-source CRM.",
+    "YC encouraged the team to launch early; the founders posted on Hacker News seeking feedback and asking readers about their CRM experiences.",
+    "Published the product repository under AGPL, along with documentation, a cloud trial and a development setup/demo; said the hosted version would be the monetization path."
+   ],
+   "outcome": "No quantified user, signup, revenue, ARR, star, or view results are supported by the retrieved sources. The Launch HN post says some people had used the CRM in the preceding weeks and were happy, but gives no number.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://bestofshowhn.com/launch-hn",
+    "https://www.ycombinator.com/companies/twenty",
+    "https://news.ycombinator.com/item?id=36791434",
+    "https://github.com/twentyhq/twenty",
+    "https://docs.twenty.com"
+   ]
+  },
+  {
+   "company": "Coldreach",
+   "yc_batch": "W23",
+   "year": 2023,
+   "segment": "B2B",
+   "category": "AI sales prospecting / intent signals",
+   "plays": [
+    "founder_led_sales"
+   ],
+   "tactics": [
+    "Monitored public buying-intent signals relevant to a prospect’s product, then personalized outreach to reference the signal instead of sending generic mass emails."
+   ],
+   "outcome": "Reported a 3.8% reply rate across more than 500,000 signal-referencing emails. YC says targeted outreach typically yields 2–8× higher booking rates than random outreach.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/coldreach",
+    "https://yespress.io/coldreach-yc-w23"
+   ]
+  },
+  {
+   "company": "Electric Air",
+   "yc_batch": "W23",
+   "year": 2023,
+   "segment": "B2C",
+   "category": "Heat pump sold directly to homeowners",
+   "plays": [
+    "community_launches"
+   ],
+   "tactics": [
+    "Posted a Launch HN announcement for its direct-to-homeowner heat pump."
+   ],
+   "outcome": "The launch ranking page lists 927 points and 789 comments. No signup, waitlist, or revenue figure was found.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://news.ycombinator.com/item?id=35138319",
+    "https://bestofshowhn.com/launch-hn"
+   ]
+  },
+  {
+   "company": "Fern API",
+   "yc_batch": "W23",
+   "year": 2023,
+   "segment": "B2B",
+   "category": "Developer tools / SaaS / API; open-source API tooling for generating SDKs, API documentation, and server code",
+   "plays": [
+    "open_source_distribution",
+    "waitlist_and_referrals",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Launched through YC Launch YC with a product explanation, user testimonial, GitHub-star request, blog link, and demo-booking call to action.",
+    "Made the generators open source and invited developers to star the GitHub repository.",
+    "Published a blog case study about Candid Health using Fern.",
+    "Used tailored product demos; the YC company page specifically tells prospects to request a demo and mention “Launch YC.”",
+    "Positioned Fern around schema-first API development: customers define an API schema or provide an OpenAPI specification, and Fern generates SDKs, docs, Postman collections, and server-side validation."
+   ],
+   "outcome": "YC reports that since launching in 2023 Fern has been trusted by over 200 customers, including Square, Webflow, ElevenLabs, Auth0, and Intercom. The YC Launch page displays 58 (launch-page score/engagement indicator; not a user or customer count). No verified early signup, revenue, ARR, GitHub-star, or view totals were found in the available evidence.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/fern",
+    "https://www.ycombinator.com/launches/I03-fern-sdks-for-your-api",
+    "https://github.com/fern-api/fern",
+    "https://buildwithfern.substack.com/p/how-candid-sped-up-api-development"
+   ]
+  },
+  {
+   "company": "Helicone",
+   "yc_batch": "W23",
+   "year": 2023,
+   "segment": "B2B",
+   "category": "Open-source LLM observability and development platform",
+   "plays": [
+    "open_source_distribution",
+    "community_launches"
+   ],
+   "tactics": [
+    "Built a low-friction product around a one-line integration to trace requests and responses, track token usage, and debug production issues.",
+    "Used open source and self-hosting to address trust concerns about routing company traffic through an observability product.",
+    "Offered a free demo/signup and a self-deploy option with an open-source Helm chart.",
+    "Talked with users and used feedback to expand from logging into prompt management, evaluations, experimentation, and release workflows.",
+    "Automated most of its Product Hunt launch; reached #1 Product of the Day."
+   ],
+   "outcome": "Founder’s project page reports 30k+ signups, 5.2k GitHub stars, 14T+ tokens processed, 36M+ end users tracked, and $1M+ ARR. The 2025 Show HN post says the product had processed over 2.1B requests and 2.6T tokens. Exact pricing and a specific sales motion are not established by the sources reviewed.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.justintorre.com/projects/helicone",
+    "https://news.ycombinator.com/item?id=42806254",
+    "https://www.ycombinator.com/companies/helicone",
+    "https://www.helicone.ai/blog/product-hunt-experience"
+   ]
+  },
+  {
+   "company": "Infisical",
+   "yc_batch": "W23",
+   "year": 2023,
+   "segment": "B2B and developer-focused",
+   "category": "Open-source security infrastructure for developers",
+   "plays": [
+    "founder_led_sales",
+    "open_source_distribution",
+    "community_launches",
+    "launch_video_and_x",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Launched an open-source secrets-management product and built participation through GitHub contributions and a community.",
+    "Open-sourced the project on November 21, 2022, and promoted it in several subreddits, including r/opensource, r/github, and r/node.",
+    "Earned newsletter mentions in TLDR the day after Reddit posts and Console.dev a few days later; the founders describe these as organic mentions, not paid placements.",
+    "Benefited from word of mouth, including a tweet from Vercel CEO Guillermo Rauch and a prominent listing on Korean developer forum Geek News.",
+    "Published a Show HN post that reached #3 on the main page; also recommended relevant blog reposts to Hacker News. The founders said their YC Launch HN was still forthcoming at the time of the growth account."
+   ],
+   "outcome": "The company reported about 90 GitHub stars at open-source launch, then 3,000 stars within roughly two months; its Show HN reached #3 and brought users, stars, and contributors. YC's profile, in its historical launch-era description, reported 4.2K+ GitHub stars, 50 contributors, and 220+ community members. No specific early customer, signup, revenue, or ARR figure is supported by the gathered sources.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/infisical",
+    "https://infisical.com/blog/how-we-got-3000-github-stars-in-2-months",
+    "https://news.ycombinator.com/item?id=36788210"
+   ]
+  },
+  {
+   "company": "Langfuse",
+   "yc_batch": "W23",
+   "year": 2023,
+   "segment": "B2B and developer-focused",
+   "category": "Open-source LLM engineering and observability platform",
+   "plays": [
+    "open_source_distribution",
+    "community_launches",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Built an open-source platform for tracing, evaluating, and improving LLM applications and agents, alongside SDKs and integrations for developers.",
+    "Started with an initial product and customers before joining YC; the founders report that early customers used the product extensively to iterate and test their LLM applications.",
+    "Published the product as open source before a public launch.",
+    "Publicly launched in July/August 2023 as “Product Analytics for LLM Apps” through Show HN, YC Launch, and Product Hunt; the company reports Product of the Day and a Golden Kitty Award on Product Hunt."
+   ],
+   "outcome": "The company reports early YC-batch customers gave substantial product feedback and referred Langfuse to other teams. A later YC company-page passage reports use by more than 50,000 companies, including 21 Fortune 50 companies, with SDKs installed over 50 million times monthly; these are later-scale figures, not early-launch results. Early launch-specific user, signup, revenue, or view counts are not established by the retrieved sources.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/langfuse",
+    "https://langfuse.com/blog/2024-11-most-used-oss-llmops",
+    "https://langfuse.com/handbook/chapters/story",
+    "https://news.ycombinator.com/item?id=37310070"
+   ]
+  },
+  {
+   "company": "LiteLLM",
+   "yc_batch": "W23",
+   "year": 2023,
+   "segment": "B2B and developer-focused",
+   "category": "Open-source LLM gateway and developer SDK",
+   "plays": [
+    "open_source_distribution",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Published a Python SDK and FastAPI server that normalize calls to 100+ LLM APIs behind the OpenAI format, with standardized exceptions and consistent outputs; offered provider integrations and invited users to star the repository and join Discord.",
+    "Launched LiteLLM as a unified interface for calling multiple LLM APIs with the OpenAI format, standardizing inputs, exceptions, and outputs."
+   ],
+   "outcome": "YC reports 50K+ GitHub stars and adoption by Rocket Money, Samsara, Lemonade, and Adobe. YC says BerriAI raised a $1.6M seed round. No supported figures found for users, signups, revenue, ARR, or launch views.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/litellm",
+    "https://github.com/BerriAI/litellm",
+    "https://x.com/LiteLLM/status/1694071434384154734"
+   ]
+  },
+  {
+   "company": "Magic Patterns",
+   "yc_batch": "W23",
+   "year": 2023,
+   "segment": "Primarily B2B/product-team oriented, with product managers, product designers, website builders, and company customers identified as users.",
+   "category": "AI design and prototyping tool for software/product teams; helps users turn product ideas into clickable prototypes and iterate on existing products.",
+   "plays": [
+    "launch_video_and_x"
+   ],
+   "tactics": [
+    "Users prompt the web app to generate prototypes from product ideas; founder demonstrates a food-ordering onboarding-flow example.",
+    "The founder says that a more representative use pattern is repeatedly iterating on an existing product, rather than only generating an initial prototype.",
+    "Customer example shown in the YC video: a YC company used Magic Patterns for extensive iteration on a website."
+   ],
+   "outcome": "YC’s company page identifies the company as founded in 2023 and part of Winter 2023. The YC video had 4,286 views in the retrieved page content. The available evidence does not provide measurable user, signup, revenue, ARR, or open-source-star results. The search snippet reported $1M ARR and a $6M Series A, but those figures were not confirmed in retrieved page content.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/magic-patterns",
+    "https://www.youtube.com/watch?v=-moAmKQk72A"
+   ]
+  },
+  {
+   "company": "Reflex",
+   "yc_batch": "W23",
+   "year": 2023,
+   "segment": "Both",
+   "category": "Open-source Python web-development framework and AI app builder",
+   "plays": [
+    "open_source_distribution",
+    "community_launches"
+   ],
+   "tactics": [
+    "Built and promoted an open-source framework for creating full-stack web apps entirely in Python; used the framework as the foundation of its app-building offering.",
+    "Launched Pynecone publicly on Hacker News as an open-source framework for building web apps in pure Python and deploying with one command.",
+    "Promoted the project through a YC Launch page with an installation/demo-oriented description.",
+    "Launched an open-source Python framework for building and deploying web apps."
+   ],
+   "outcome": "YC reports over 1 million apps created, 27,000 GitHub stars, and use by 30% of Fortune 500 companies for internal tools and data-driven applications. Lux Capital reported 5,000 monthly developers creating 15,000 apps after launch in December 2022. YC's page lists $130K–$…; the amount/context is incomplete in the retrieved snippet, so revenue or ARR cannot be established. Pricing and specific sales motion are unknown.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/reflex",
+    "https://www.ycombinator.com/launches/Hpk-pynecone-web-apps-in-pure-python",
+    "https://news.ycombinator.com/item?id=35136827",
+    "https://www.luxcapital.com/news/our-investment-in-reflex-building-web-apps-in-pure-python",
+    "https://bestofshowhn.com/launch-hn"
+   ]
+  },
+  {
+   "company": "Resend",
+   "yc_batch": "W23",
+   "year": 2023,
+   "segment": "B2B",
+   "category": "Developer-focused transactional and marketing email API/platform",
+   "plays": [
+    "open_source_distribution",
+    "launch_video_and_x",
+    "waitlist_and_referrals",
+    "pilots_and_pricing",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Released an open-source project for building modern email templates in 2022; Resend grew out of the problem the project exposed.",
+    "Differentiated on developer experience, iterating from user feedback and detailed product improvements; initially had no sales team.",
+    "Published 90 blog posts, 28 changelogs, and 45 videos in 2025; attended 9 conferences.",
+    "Later added templates and pay-as-you-go pricing; the cited 2025 growth account does not quantify the effect of these tactics."
+   ],
+   "outcome": "The company reported reaching 1,000,000 users in 2025, up from 249,000; revenue grew 5x. React Email GitHub stars rose from 15,000 to 17,000 and the Resend npm package's weekly downloads from 189,000 to 1.4 million. It also reported sending tens of millions of emails daily. No launch-specific signups or early revenue figure is established by the retrieved sources.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/resend",
+    "https://resend.com/blog/1-million-users"
+   ]
+  },
+  {
+   "company": "Syncly",
+   "yc_batch": "W23",
+   "year": 2023,
+   "segment": "B2B",
+   "category": "AI customer feedback analysis",
+   "plays": [
+    "community_launches"
+   ],
+   "tactics": [
+    "Launched on Product Hunt; founder said the Product Hunt community's support helped them partner with hundreds of companies."
+   ],
+   "outcome": "Its Product Hunt launch dashboard reports 1,040 upvotes; founder attributed partnerships with hundreds of companies to Product Hunt community support.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://hunted.space/dashboard/syncly-yc-w23-2",
+    "https://www.linkedin.com/posts/synclyyc_we-are-thrilled-to-announce-our-syncly-product-activity-7160182563133616128-My42"
+   ]
+  },
+  {
+   "company": "Trigger.dev",
+   "yc_batch": "W23",
+   "year": 2023,
+   "segment": "B2B",
+   "category": "Open-source developer platform for event-driven background tasks and AI workflows in TypeScript",
+   "plays": [
+    "open_source_distribution",
+    "community_launches",
+    "waitlist_and_referrals",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Launched as an open-source, developer-first alternative to Zapier, with an SDK for workflows written directly in a codebase.",
+    "Promoted the product on Hacker News with a Show HN post.",
+    "Opened its v3 cloud to everyone in July 2024 after operating a waitlist; offered Free, Hobby, and Pro plans and a self-hosting option.",
+    "Gathered feedback by speaking with hundreds of v2 users and used it to address timeouts, long-running processes, and double billing.",
+    "No specific outbound-sales motion or content-marketing campaign is documented in the retrieved sources."
+   ],
+   "outcome": "YC says the founders' prior open-source project, JSON Hero, was used by more than 35,000 developers per month; this is not a Trigger.dev user count. By July 2024, Trigger.dev reported speaking with hundreds of v2 users, but the retrieved sources give no specific Trigger.dev user, signup, revenue, ARR, star, or view totals. A later company description reports hundreds of millions of agents executed monthly, but no date or further context was retrieved.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/trigger-dev",
+    "https://trigger.dev/blog/v3-open-access",
+    "https://news.ycombinator.com/item?id=34610686",
+    "https://trigger.dev/blog/series-a"
+   ]
+  },
+  {
+   "company": "Type",
+   "yc_batch": "W23",
+   "year": 2023,
+   "segment": "B2C and B2B",
+   "category": "AI writing and document editor",
+   "plays": [
+    "pilots_and_pricing"
+   ],
+   "tactics": [
+    "Free allocation of AI commands per account, with paid plan for unlimited AI usage"
+   ],
+   "outcome": "More than 300,000 writers have started a story in Type.ai.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/type",
+    "https://news.ycombinator.com/item?id=35442103"
+   ]
+  },
+  {
+   "company": "Candle",
+   "yc_batch": "F24",
+   "year": 2024,
+   "segment": "B2C",
+   "category": "Consumer social app for couples",
+   "plays": [
+    "launch_video_and_x",
+    "short_form_and_creators"
+   ],
+   "tactics": [
+    "An intern, who later became marketing lead, posted a TikTok about the app; it went viral and unexpectedly gained traction in Europe.",
+    "The founding team rapidly tested more than 10 product ideas before settling on a swipeable deck of conversation questions.",
+    "An intern who later became the marketing lead posted a TikTok about the app; it went viral and unexpectedly gained traction in Europe. The initial product was a swipeable deck of conversation questions for couples and friends.",
+    "An intern, later the startup’s marketing lead, posted a TikTok about the app’s early prototype; it went viral and unexpectedly attracted users in Europe.",
+    "Pivoted through more than a dozen ideas after joining YC; the resulting product centers on daily shared connection prompts and activities."
+   ],
+   "outcome": "TechCrunch reported that six months after launch Candle had 300,000 users, including 150,000 couples; over 250,000 monthly active users; a DAU/MAU ratio around 50%; multiple Apple App Store top-25 rankings; and monthly revenue above $150,000 (over $1 million annualized). The YC page separately displayed 110k MAUs. Specific acquisition channels, launch tactics, sales motion, content, open-source activity, and pricing are not established by the retrieved evidence.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://techcrunch.com/2025/09/24/these-yc-founders-pivoted-5-times-before-building-a-social-app-that-nabbed-300k-users-and-over-1m-arr-in-6-months/",
+    "https://www.ycombinator.com/companies/candle"
+   ]
+  },
+  {
+   "company": "HYBRD",
+   "yc_batch": "F24",
+   "year": 2024,
+   "segment": "B2C",
+   "category": "Consumer fitness app",
+   "plays": [
+    "founder_led_sales",
+    "waitlist_and_referrals",
+    "pilots_and_pricing"
+   ],
+   "tactics": [
+    "Offered a 7-day free trial",
+    "Used a recognized coach's personalized training plans and publicized the partnership",
+    "Invited users to join local workout clubs and share the app with athletic friends"
+   ],
+   "outcome": "The founder reported that the tracking-only app had processed hundreds of thousands of workouts; the launch post also said coach Alex Viada bought an iPhone to try the app and partnered with HYBRD. No resulting growth or customer count was stated.",
+   "evidence": "qualitative",
+   "source_urls": [
+    "https://www.ycombinator.com/launches/OpU-hybrd-get-faster-stronger"
+   ]
+  },
+  {
+   "company": "PearAI",
+   "yc_batch": "F24",
+   "year": 2024,
+   "segment": "Developer tool; customer segment not specified in available sources",
+   "category": "Open-source AI code editor",
+   "plays": [
+    "open_source_distribution",
+    "launch_video_and_x",
+    "short_form_and_creators"
+   ],
+   "tactics": [
+    "Released a proof-of-concept AI code editor on GitHub, promoted with a bold tweet and influencer-style YouTube video; the launch sparked immediate controversy over its relationship to open-source projects.",
+    "Launched with an X post thread and YouTube video; the initial launch drew intense online controversy over its fork of Continue and its license.",
+    "Following backlash, the founders apologized, switched to a standard open-source license, and better documented the open-source work underlying PearAI.",
+    "The founders later graduated from YC with a modified idea and a new initial product."
+   ],
+   "outcome": "The launch generated substantial online attention, but the available evidence gives no attributable user, signup, revenue, ARR, GitHub-star, or view count. TechCrunch reported a $1.25 million seed round, including YC's $375,000 standard deal; that is funding, not revenue.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://techcrunch.com/2024/12/20/after-causing-outrage-on-the-first-day-of-y-combinator-ai-code-editor-pearai-lands-1m-seed/",
+    "https://www.youtube.com/watch?v=18cHBU05zK0",
+    "https://x.com/CodeFryingPan/status/1840831339337302204",
+    "https://techcrunch.com/2024/09/30/y-combinator-is-being-criticized-after-it-backed-an-ai-startup-that-admits-it-basically-cloned-another-ai-startup/"
+   ]
+  },
+  {
+   "company": "Unusual",
+   "yc_batch": "F24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "AI search / agent discovery",
+   "plays": [
+    "ai_search_visibility"
+   ],
+   "tactics": [
+    "AgentDesk lets AI agents visiting a customer’s website ask questions and receive real-time company answers; the company also describes AI-targeted PR campaigns and AI-generated personalized websites."
+   ],
+   "outcome": "AgentDesk had handled more than 14,000 agent conversations since July; Unusual says its AI-generated websites boosted conversions up to 4x.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/unusual"
+   ]
+  },
+  {
+   "company": "Conveo",
+   "yc_batch": "S24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "AI customer research and consumer-insights platform",
+   "plays": [
+    "yc_network_beachhead",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Used a free-interview offer to attract YC startups and gather product feedback"
+   ],
+   "outcome": null,
+   "evidence": "qualitative",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/conveo"
+   ]
+  },
+  {
+   "company": "Emergent",
+   "yc_batch": "S24",
+   "year": 2024,
+   "segment": "B2C and B2B",
+   "category": "AI app builder / prosumer",
+   "plays": [
+    "launch_video_and_x",
+    "short_form_and_creators",
+    "waitlist_and_referrals",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Ran an invite-code beta with influencers, tracked codes to identify which creators and content converted, and had influencers demonstrate apps built for their audiences (for example, gaming influencers showing games). After opening the product publicly, word of mouth and organic growth increased."
+   ],
+   "outcome": "The YC interview reported roughly 1.7 million platform users and more than 2.5 million apps built three months after launch.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/library/d2-emergent-the-ai-app-builder-for-everyone",
+    "https://www.ycombinator.com/companies/emergent"
+   ]
+  },
+  {
+   "company": "Intryc",
+   "yc_batch": "S24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "AI quality assurance for customer-experience teams",
+   "plays": [],
+   "tactics": [
+    "Released an AI QA tool during its S24 batch for companies to monitor customer interactions; the source describes the product launch but not the specific customer-acquisition process."
+   ],
+   "outcome": "The product was designed to monitor up to 100% of customer interactions and prioritize important samples. No customer or revenue count was included in the retrieved evidence.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/launches/OYL-intryc-ai-simulations-and-qa-for-cx-teams"
+   ]
+  },
+  {
+   "company": "Laminar",
+   "yc_batch": "S24",
+   "year": 2024,
+   "segment": "B2B/developer tool",
+   "category": "Open-source observability and analytics for AI agents and complex LLM applications",
+   "plays": [
+    "open_source_distribution",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Made the observability platform open source and presented it as purpose-built for AI agents.",
+    "Offered a developer-oriented product for tracing complex workflows and replaying and debugging agent runs.",
+    "YC company page describes Signals: users specify behaviors in natural language; Laminar scans traces and clusters matching events into patterns.",
+    "YC listing links two Laminar launch pages; details of launch performance and acquisition tactics are not available in the retrieved content."
+   ],
+   "outcome": "The GitHub repository showed 3.6k stars when retrieved. No substantiated user, signup, revenue, ARR, or view counts were found in the retrieved evidence.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/laminar",
+    "https://github.com/lmnr-ai/lmnr",
+    "https://www.ycombinator.com/launches/Ljw-laminar-open-source-observability-and-analytics-for-complex-llm-apps",
+    "https://www.ycombinator.com/launches/LPK-laminar-developer-platform-to-ship-reliable-llm-agents-10x-faster"
+   ]
+  },
+  {
+   "company": "Mem0",
+   "yc_batch": "S24",
+   "year": 2024,
+   "segment": "B2B / developer-focused",
+   "category": "Open-source memory layer for AI applications and agents",
+   "plays": [
+    "open_source_distribution",
+    "community_launches",
+    "launch_video_and_x",
+    "pilots_and_pricing",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Launched the open-source project as a memory layer that adds persistent context and personalization to AI apps.",
+    "Used a Show HN post to introduce the project to Hacker News.",
+    "Founder X posts helped renew attention around product releases, partnerships, and fundraising.",
+    "Published pricing-related search content about adjacent products; an independent teardown estimates its Claude pricing page generated about 4,027 organic visits per month, or 61.5% of organic traffic.",
+    "Public evidence retrieved here does not specify an early direct-sales motion or the product's pricing."
+   ],
+   "outcome": "The YC/company search result reports 41,000 GitHub stars and 14 million Python package downloads since launch; the YC profile confirms the open-source product and its use case. The independent teardown estimates about 4,027 monthly organic visits to a pricing-related page. No verified early-user, signup, revenue, or ARR figure was found in the retrieved sources.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/mem0",
+    "https://news.ycombinator.com/item?id=41447317",
+    "https://www.systemaic.com/teardowns/mem0",
+    "https://mem0.ai/series-a"
+   ]
+  },
+  {
+   "company": "SimCare",
+   "yc_batch": "S24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "AI healthcare education",
+   "plays": [
+    "founder_led_sales",
+    "pilots_and_pricing"
+   ],
+   "tactics": [
+    "The founder built an AI clinical communications coach after struggling with a clinical communications test and an unaffordable tutor; after using it, he launched it to others. For the subsequent healthcare-training product, the founders directly approached institutions and closed pilot programs."
+   ],
+   "outcome": "The YC company launch post reports 2,500 users and $5,000 MRR in three weeks for the initial coach, and 30 institutional pilots closed in three weeks for SimCare AI.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/simcare"
+   ]
+  },
+  {
+   "company": "Simple AI",
+   "yc_batch": "S24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "AI voice agents for sales",
+   "plays": [],
+   "tactics": [
+    "Tested the beta extensively with an initial user group and used real-world tasks such as appointments, store availability checks, and customer-support calls to evaluate it.",
+    "Publicly launched a consumer phone-assistant product after the beta."
+   ],
+   "outcome": "The YC launch page says the beta was tested with an initial 1,000 users. The company profile also claims its sales agents outperform trained live reps by 30% on conversion and upsell; these are company-stated figures, not independently verified.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/simple-ai",
+    "https://www.ycombinator.com/launches/Lal-simple-ai-a-better-siri"
+   ]
+  },
+  {
+   "company": "Spur",
+   "yc_batch": "S24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "AI-powered website QA and test automation agents",
+   "plays": [
+    "yc_network_beachhead"
+   ],
+   "tactics": [
+    "Built connections and community at YC; those relationships created opportunities, and YC became a customer."
+   ],
+   "outcome": "Raised $4.5 million in a seed round led by First Round Capital. YC is a customer. A company case study reports that Spur helped YC reach 90% test coverage in 14 days. No substantiated user, signup, revenue, ARR, star, or view figures were found in the gathered sources.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/spur",
+    "https://www.businessinsider.com/yale-alumni-spur-funding-ai-agent-startup-2025-4",
+    "https://www.spurtest.com/case-studies/y-combinator"
+   ]
+  },
+  {
+   "company": "Stack Auth",
+   "yc_batch": "S24",
+   "year": 2024,
+   "segment": "Developer-focused",
+   "category": "Open-source authentication platform",
+   "plays": [
+    "open_source_distribution",
+    "community_launches",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Launched an open-source Auth0/Clerk alternative on Hacker News and offered self-hosting or managed hosting, with data export and no lock-in as stated in the launch description.",
+    "Launched as an open-source Auth0/Clerk alternative; offered Apache 2.0 software that could be self-hosted alongside a cloud service.",
+    "Presented the product directly to developers on Hacker News, emphasizing simpler setup, documented APIs, authorization, and user management.",
+    "Used the YC Launch YC post to explain use cases and product features, link to docs and GitHub, and invite interested users to schedule a call."
+   ],
+   "outcome": "The HN search-result record reports 280 points and 141 comments on the launch post. No adoption or customer result was retrieved.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://news.ycombinator.com/item?id=41194673",
+    "https://www.ycombinator.com/companies/hexclave",
+    "https://www.ycombinator.com/launches/LTJ-stack-auth-open-source-user-authentication-that-doesn-t-suck",
+    "https://news.ycombinator.com/item?id=41092942"
+   ]
+  },
+  {
+   "company": "Unsloth AI",
+   "yc_batch": "S24",
+   "year": 2024,
+   "segment": "Developer-focused; the sources gathered do not establish a specific B2B or B2C sales model.",
+   "category": "Open-source developer tools and infrastructure for reinforcement learning and fine-tuning large language models; YC describes it as Generative AI, Open Source, Infrastructure, and AI.",
+   "plays": [
+    "open_source_distribution",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Released an open-source fine-tuning package; its introduction page claims 30× faster LLM training and 60% less memory use.",
+    "Built around compatibility with the Hugging Face ecosystem (as described in a search result for the Hugging Face blog).",
+    "Announced YC backing and an open-source roadmap.",
+    "Planned Unsloth Studio with free Google Colab use or local offline installation, based on the roadmap page."
+   ],
+   "outcome": "YC's company profile reports over 10 million monthly model downloads and 40,000 GitHub stars. The roadmap page's linked GitHub counter showed 79.8k, but the retrieved passage does not identify a measurement date; no reliable user, signup, revenue, ARR, or views figures were established. The search results included an unrelated later HN launch for Unsloth Studio, so its results are not attributed here.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/unsloth-ai",
+    "https://www.unsloth.ai/roadmap-yc",
+    "https://unsloth.ai/introducing",
+    "https://huggingface.co/blog/unsloth-trl"
+   ]
+  },
+  {
+   "company": "Void editor",
+   "yc_batch": "S24",
+   "year": 2024,
+   "segment": "Developer-focused product; customer segment not specified as exclusively B2B or B2C",
+   "category": "Open-source AI code editor; Cursor alternative",
+   "plays": [
+    "open_source_distribution",
+    "waitlist_and_referrals",
+    "pilots_and_pricing",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Launched through YC's Launch YC page with a product explanation and calls to try the editor and star the GitHub repository.",
+    "Invited interested developers to join Discord, email the team, and contribute code; the team offered to help contributors get started.",
+    "Promoted open source, model choice, local/self-hosting, privacy, editable prompts, and community-made AI features as differentiators.",
+    "No documented direct sales motion, content program, or pricing tactic found in the gathered sources."
+   ],
+   "outcome": "The gathered sources provide no measured user, signup, revenue, ARR, GitHub-star, or view results. The YC launch page displayed 80 (the page's displayed count); it does not identify that figure as users, customers, or revenue.",
+   "evidence": "qualitative",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/void",
+    "https://www.ycombinator.com/launches/Lrh-void-the-open-source-cursor-alternative"
+   ]
+  },
+  {
+   "company": "Wordware",
+   "yc_batch": "S24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "AI application development platform",
+   "plays": [
+    "launch_video_and_x",
+    "free_tool_or_viral_app",
+    "pilots_and_pricing",
+    "yc_network_beachhead"
+   ],
+   "tactics": [
+    "Reported production use at YC companies, indicating early adoption through startup teams; the retrieved source does not specify how those customers were reached.",
+    "Built a viral app using the underlying Wordware product, making the product itself demonstrate the platform.",
+    "Timed the main Wordware launch to coincide with peak interest in the viral app and made the connection between the app and Wordware explicit.",
+    "Used paid features and forms to manage demand and qualify leads.",
+    "Converted attention into sales calls and promoted a company plan priced at $899/month."
+   ],
+   "outcome": "Founder’s retrospective reports that the Twitter project generated $100,000 in the preceding seven days. On August 14, the founder reported 272,000 users registered on wordware.ai and growth of about 20,000 per day, while cautioning that the figures might be inflated. The founder also said the company plan was growing explosively and that the calendar was full of calls; no specific count of calls or company-plan customers was given. The YC page identifies the batch as Summer 2024.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/launches/LVS-wordware-build-your-ai-stack-20x-faster",
+    "https://www.ycombinator.com/companies/wordware",
+    "https://kozera.substack.com/p/story-of-the-legendary-launch-wordware",
+    "https://x.com/kozerafilip/status/1824101090981503154"
+   ]
+  },
+  {
+   "company": "Aqua Voice",
+   "yc_batch": "W24",
+   "year": 2024,
+   "segment": "B2C",
+   "category": "Voice-driven text editor and AI dictation",
+   "plays": [
+    "community_launches",
+    "launch_video_and_x"
+   ],
+   "tactics": [
+    "Launched a voice-only text editor; YC partner Jared Friedman called it the top Hacker News launch for a consumer product ever.",
+    "Launched as a voice-only text editor, pitching natural-language dictation and editing commands; posted a Launch HN introducing the product.",
+    "Later promoted a desktop version as the best way to use Aqua; subsequent posts promoted iOS availability and positioning it as a voice keyboard across apps."
+   ],
+   "outcome": "A portfolio-related LinkedIn search result reports roughly $330K ARR, but provides no underlying measurement date or supporting detail. No verified early user, signup, revenue beyond that report, view, or open-source-star figures were found in the retrieved sources. HN page content retrieved did not provide launch vote or comment totals.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://news.ycombinator.com/item?id=39828686",
+    "https://www.ycombinator.com/launches/Kjl-aqua-voice-voice-only-text-editor",
+    "https://x.com/snowmaker/status/1775588976306553305",
+    "https://www.ycombinator.com/companies/aqua-voice"
+   ]
+  },
+  {
+   "company": "Artisan AI",
+   "yc_batch": "W24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "B2B sales automation / AI sales representative",
+   "plays": [
+    "founder_led_sales",
+    "community_launches",
+    "pilots_and_pricing"
+   ],
+   "tactics": [
+    "Collected email sign-ups before the product was ready, aiming to have prospective customers waiting at launch",
+    "Used cold email to speak with potential users before building; conducted user interviews during development and adjusted the product based on feedback",
+    "Sought paying beta users early and recommended offering a free trial at launch",
+    "Used branding, clear product messaging, and marketing assets to support launch"
+   ],
+   "outcome": "The founder reported reaching $10K MRR a few weeks after launching Ava. The sources retrieved do not specify sign-up totals, customer counts, revenue beyond that MRR figure, billboard results, views, or other quantified growth metrics.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/artisan",
+    "https://www.reddit.com/r/ycombinator/comments/1aj22fu/how_we_grew_artisan_to_10k_mrr_in_a_few_weeks/"
+   ]
+  },
+  {
+   "company": "BiteSight",
+   "yc_batch": "W24",
+   "year": 2024,
+   "segment": "B2C",
+   "category": "Food discovery and delivery app",
+   "plays": [
+    "launch_video_and_x",
+    "short_form_and_creators"
+   ],
+   "tactics": [
+    "Founder-pitch/promotional video about the app went viral on TikTok; founder’s presentation clip was also shared on Instagram Reels."
+   ],
+   "outcome": "A viral TikTok helped drive more than 100,000 new users; the app reached No. 2 in the U.S. App Store Food & Beverage category. A related founder-pitch clip amassed nearly 4 million TikTok likes and about 250,000 Instagram likes. A later acquisition announcement reported over 150,000 downloads.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://techcrunch.com/2025/07/24/how-a-y-combinator-food-delivery-app-used-tiktok-to-soar-in-the-app-store/",
+    "https://entarabi.com/en/2026/10/snoonu-acquires-u-s-startup-bitesight-in-its-first-international-acquisition/",
+    "https://www.ycombinator.com/companies/bitesight"
+   ]
+  },
+  {
+   "company": "Creo",
+   "yc_batch": "W24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "Internal tools development platform with Next.js and AI",
+   "plays": [
+    "community_launches",
+    "launch_video_and_x",
+    "free_tool_or_viral_app",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Launched the product publicly and invited users to try it or start without signup through its documentation.",
+    "The founders said they had initially underemphasized the AI offering while pitching the starter product, then recognized that AI value needed clearer emphasis."
+   ],
+   "outcome": "The founders referred to existing users/customers, but the Launch HN page supplied no quantified traction or account of how those customers were first acquired.",
+   "evidence": "qualitative",
+   "source_urls": [
+    "https://news.ycombinator.com/item?id=39907073"
+   ]
+  },
+  {
+   "company": "Danswer",
+   "yc_batch": "W24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "Open-source AI search and chat over private data",
+   "plays": [
+    "open_source_distribution",
+    "community_launches"
+   ],
+   "tactics": [
+    "Made the product self-hostable and open source, with an aim to serve smaller teams that larger competitors often ignore.",
+    "Used the Launch HN post to explain the product, its technical design, and customer use cases."
+   ],
+   "outcome": "The founders said some teams self-hosted open-source LLMs to air-gap the system. The post described use cases in support, sales, engineering, and onboarding; it gave no customer-count or revenue figure.",
+   "evidence": "qualitative",
+   "source_urls": [
+    "https://news.ycombinator.com/item?id=39467413"
+   ]
+  },
+  {
+   "company": "Delve",
+   "yc_batch": "W24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "AI-native B2B compliance automation (SOC 2, HIPAA, ISO 27001 and related frameworks)",
+   "plays": [
+    "founder_led_sales"
+   ],
+   "tactics": [
+    "Positioned compliance as a blocker to enterprise sales and faster certification as the solution.",
+    "Used AI agents to collect compliance evidence and automate work; the founders describe automating 90% of compliance work.",
+    "Built in response to customer calls, including adding 21 CFR compliance in five days.",
+    "YC launch directed prospects to book a demo."
+   ],
+   "outcome": "At YC launch, Delve reported 100+ fast-growing companies as customers and said customers had won contracts with enterprises including OpenAI, PayPal, Indeed, and Hertz. The founders later reported 500+ paying customers before their Series A, saying customers could become SOC 2 compliant in 2–3 weeks and were switching from incumbents mid-implementation. No substantiated signups, revenue/ARR, or launch views are available in the retrieved sources.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/launches/Mgw-delve-ai-that-helps-companies-automate-hours-of-compliance-busywork",
+    "https://www.reddit.com/r/ycombinator/comments/1m6lw4v/we_went_from_yc_w24_to_500_customers_and_32m/"
+   ]
+  },
+  {
+   "company": "Eggnog",
+   "yc_batch": "W24",
+   "year": 2024,
+   "segment": "B2C",
+   "category": "AI-generated video platform with consistent characters",
+   "plays": [
+    "community_launches",
+    "launch_video_and_x",
+    "waitlist_and_referrals",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Launched an AI video platform and shared character-consistent AI videos; YC described it as YouTube for AI-generated content.",
+    "Used a humorous San Francisco “American Psycho” video as a shareable showcase; it received over 100,000 Twitter views, then made a follow-up in the same universe with a new character",
+    "Publicly launched the product and asked people to make a video, post it on Twitter, and tag the founders",
+    "Positioned consistent characters and the ability to share/remix characters as its distinguishing product hook",
+    "Shared example videos in the Launch HN post and solicited feedback; founders said early users sometimes had to rerun generations to get a desired result"
+   ],
+   "outcome": "A YC company-launch page reports that its most popular Eggnog-made video received 100,000 views on Twitter in 24 hours; the founders also said on Launch HN that their San Francisco “American Psycho” video got over 100,000 Twitter views. No user, signup, revenue, or ARR figures for Eggnog were found in the retrieved sources. YC described its technology as using a mix of open-source diffusion models and post-processing; no evidence of an open-source Eggnog product, pricing, or a sales motion was found.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/eggnog",
+    "https://news.ycombinator.com/item?id=39853474",
+    "https://x.com/snowmaker/status/1775588977564877281",
+    "https://www.linkedin.com/posts/y-combinator_launch-yc-eggnog-youtube-for-ai-generated-activity-7175883973531766784-0gTz"
+   ]
+  },
+  {
+   "company": "Greptile",
+   "yc_batch": "W24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "AI-powered code review and codebase Q&A",
+   "plays": [
+    "open_source_distribution",
+    "community_launches",
+    "pilots_and_pricing"
+   ],
+   "tactics": [
+    "Launched on Hacker News as “RAG on codebases that actually works,” inviting developers to try it and discuss the product. The HN page includes links to the product and Discord for help with processing issues.",
+    "Offered codebase Q&A and pull-request reviews that use context from the full codebase; YC says companies catch more bugs and merge PRs 4x faster on average.",
+    "Product is available in the cloud or can be hosted in a customer’s cloud, including an air-gapped VPC.",
+    "Pricing was linked from the HN launch; exact early pricing and sales motion are not established by the retrieved evidence."
+   ],
+   "outcome": "YC says Greptile is used by companies including PostHog, Raycast, Vouch, Podium, and YC’s internal software team to review millions of changes every week. A YC launch-related LinkedIn snippet reports engineers at more than 250 companies used its codebase Q&A product. Exact launch signups, revenue, ARR, HN views, and GitHub stars are unknown.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/greptile",
+    "https://news.ycombinator.com/item?id=39604961",
+    "https://www.linkedin.com/posts/y-combinator_launch-yc-greptile-ai-expert-that-understands-activity-7173407404645052416-VaL0",
+    "https://greptile.com/pricing"
+   ]
+  },
+  {
+   "company": "Leya",
+   "yc_batch": "W24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "Generative AI; LegalTech",
+   "plays": [
+    "launch_video_and_x",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Built an AI legal workspace for law firms, automating legal research, drafting, and document review.",
+    "A third-party video says the company was adopted by over 50 law firms within three months; it also claims a freemium offering, referral rewards, and integrations with Microsoft Office 365 and Google Workspace. These specific go-to-market claims are not corroborated by the YC page or other primary evidence gathered."
+   ],
+   "outcome": "A third-party video reports adoption by over 50 law firms within three months. YC identifies the company as W24. YC's current company page says it has scaled to $200M+ ARR, but the gathered page excerpt does not establish the timing or method of that growth. No verified early-user counts, signups, revenue figures, views beyond the cited video’s 847 views, or open-source metrics were found.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/legora",
+    "https://www.youtube.com/watch?v=RzmaRFHFuQs",
+    "https://www.linkedin.com/posts/y-combinator_leya-yc-w24-has-raised-25-million-in-series-activity-7219359651765571584-1-UU",
+    "https://www.linkedin.com/posts/y-combinator_leya-yc-w24-has-raised-105m-in-a-seed-activity-7196903843719225344-tpZi"
+   ]
+  },
+  {
+   "company": "Million.js",
+   "yc_batch": "W24",
+   "year": 2024,
+   "segment": "Developer tool; audience is software developers",
+   "category": "Open-source React performance/optimizing compiler",
+   "plays": [
+    "open_source_distribution",
+    "community_launches",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Built and published an open-source React optimization tool; the founder’s Show HN post presented its automatic mode, benchmark claims, and links to the product and technical explanation."
+   ],
+   "outcome": "By the August 11, 2023 Show HN post, Million.js had 11,000 GitHub stars and hundreds of thousands of npm downloads. The post received 15 points and one comment. The founder claimed automatic mode was around 70% faster than React on the JS Framework Benchmark. Revenue, customers, signups, views, and pricing are not established by the sources retrieved.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/million",
+    "https://www.linkedin.com/posts/y-combinator_millionjs-yc-w24-identifies-slow-react-activity-7171202949094866944-CFb1",
+    "https://news.ycombinator.com/item?id=37085462",
+    "https://www.devtools.fm/episode/69"
+   ]
+  },
+  {
+   "company": "Pythagora",
+   "yc_batch": "W24",
+   "year": 2024,
+   "segment": "Developer-focused",
+   "category": "AI software development tool built on open-source GPT Pilot",
+   "plays": [
+    "open_source_distribution",
+    "pilots_and_pricing"
+   ],
+   "tactics": [
+    "Built the commercial developer product on top of GPT Pilot, an open-source project, using the project as a base for an AI tool that builds complex apps."
+   ],
+   "outcome": "YC’s public post says GPT Pilot had more than 22,000 GitHub stars. The evidence does not establish that this number represents Pythagora product users or customers.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.linkedin.com/posts/y-combinator_launch-yc-pythagora-first-complete-ai-activity-7170810499813638144-ZDaA"
+   ]
+  },
+  {
+   "company": "Resonance",
+   "yc_batch": "W24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "In-product marketing and experimentation platform for consumer, SMB, and startup-centric companies",
+   "plays": [
+    "founder_led_sales",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Positioned a centralized platform for launching and measuring in-product campaigns",
+    "Promoted no-code campaign creation, targeting, experimentation, analytics, and impression management",
+    "Asked product-led companies and growth/product leaders for conversations and referrals"
+   ],
+   "outcome": "The founder's launch post cited Dropbox's similar internal platform as having generated $100 million ARR, and claimed Resonance lets teams experiment up to 7x faster with 4–8x more variants. These are presented as product/benchmark claims, not Resonance revenue or customer traction.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/resonance"
+   ]
+  },
+  {
+   "company": "SSOReady",
+   "yc_batch": "W24",
+   "year": 2024,
+   "segment": "B2B",
+   "category": "Open-source SAML SSO developer tool",
+   "plays": [
+    "open_source_distribution",
+    "community_launches"
+   ],
+   "tactics": [
+    "Open-sourced the codebase under an MIT license and made the product free to become developers’ first choice for SAML SSO.",
+    "Explained the product’s approach and rationale in a Launch HN discussion."
+   ],
+   "outcome": "The founders stated their goal was developer adoption and planned future monetization through features for large companies; the available source gives no customer or usage numbers.",
+   "evidence": "qualitative",
+   "source_urls": [
+    "https://news.ycombinator.com/item?id=41110850"
+   ]
+  },
+  {
+   "company": "HarnessRouter",
+   "yc_batch": "F25",
+   "year": 2025,
+   "segment": "B2B",
+   "category": "API and sandbox infrastructure for running AI agents inside products",
+   "plays": [
+    "launch_video_and_x",
+    "pilots_and_pricing"
+   ],
+   "tactics": [
+    "Launched with a developer-facing API and an AGENTS.md setup flow designed to let builders integrate by describing a feature to their coding agent and adding an API key.",
+    "Offered a free 7-day trial and help with integration; explicitly sought introductions to teams building agent-powered product features."
+   ],
+   "outcome": "The launch post says production workloads were running for a medical research institution, a healthcare compliance company, and an AI video marketing startup. It reports no customer counts or revenue.",
+   "evidence": "qualitative",
+   "source_urls": [
+    "https://www.ycombinator.com/launches/RpL-harnessrouter-bring-the-world-s-best-ai-agents-into-your-app-with-one-api",
+    "https://www.youtube.com/watch?v=vZXvgYS7_lg"
+   ]
+  },
+  {
+   "company": "Korso",
+   "yc_batch": "F25",
+   "year": 2025,
+   "segment": "B2B",
+   "category": "AI workflow agents for manufacturing",
+   "plays": [
+    "founder_led_sales",
+    "launch_video_and_x",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Targets coordination-heavy manufacturing workflows across existing ERP, CRM, MES, and inbox systems; its launch describes agents generated from plain-English workflow descriptions.",
+    "Invited introductions to manufacturers with operations or procurement teams and offered demos."
+   ],
+   "outcome": "The launch lists deployed procurement and supplier coordination, RFQ-to-quote, and order-exception workflows, but supplies no customer counts or revenue.",
+   "evidence": "qualitative",
+   "source_urls": [
+    "https://www.ycombinator.com/launches/QKn-korso-ai-agents-for-manufacturing",
+    "https://www.youtube.com/watch?v=yOKcdERZe9w"
+   ]
+  },
+  {
+   "company": "Locus",
+   "yc_batch": "F25",
+   "year": 2025,
+   "segment": "B2B",
+   "category": "Payment infrastructure for AI agents",
+   "plays": [
+    "launch_video_and_x",
+    "pilots_and_pricing"
+   ],
+   "tactics": [
+    "The founders say feedback on agent wallets led them to build agent-accessible supply and checkout tools, and subsequent feedback that agents needed to earn money prompted the Locus Founder product.",
+    "For Locus Founder, offered limited daily free usage, a $50-per-month subscription, and a 5% share of profits above $1,000 per month."
+   ],
+   "outcome": "The YC page documents an evolving product suite—agent wallets, deployment and data APIs, checkout, and Locus Founder—but provides no customer or revenue figures.",
+   "evidence": "qualitative",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/locus",
+    "https://www.ycombinator.com/launches/Oj6-locus-payment-infrastructure-for-ai-agents",
+    "https://www.ycombinator.com/launches/Qqk-locus-founder",
+    "https://youtu.be/cjFsHAWvv7w"
+   ]
+  },
+  {
+   "company": "Mosaic",
+   "yc_batch": "F25",
+   "year": 2025,
+   "segment": "B2B",
+   "category": "Shared memory and session sync for teams’ coding agents",
+   "plays": [
+    "launch_video_and_x",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Started with a real-time collaborative coding environment, then focused on centralized agent sessions after identifying that as the most valuable feature from user feedback.",
+    "Asked users to try the product and invited introductions to engineering teams already using coding agents."
+   ],
+   "outcome": "The YC launch post reports approximately 2,000 installs and 37 organizations actively syncing. The founders say the earlier product went viral on X; no viral post metrics or pricing are stated.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/launches/T3K-mosaic-shared-memory-for-your-team-s-agents",
+    "https://x.com/dorsa_rohani/status/2074963064231952832?s=20"
+   ]
+  },
+  {
+   "company": "Narrative",
+   "yc_batch": "F25",
+   "year": 2025,
+   "segment": "B2B/prosumer",
+   "category": "AI video editing for professional creators and teams",
+   "plays": [
+    "founder_led_sales",
+    "launch_video_and_x",
+    "short_form_and_creators"
+   ],
+   "tactics": [
+    "Asked video editors and creators to try the product and provide feedback",
+    "Sought direct introductions to target customer organizations",
+    "Founders state video marketing was central to growth of their earlier consumer apps; they launched Narrative through a YC post with a product video and direct outreach to editors and creators"
+   ],
+   "outcome": "The YC launch post says professionals at corporate post-production teams, wedding videographers, and sports teams already use Narrative to cut hours from workflows. The retrieved YC page identifies Narrative as Fall 2025, not one of the requested 2024 batches, so it is excluded from the qualifying 2024 companies.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/usenarrative",
+    "https://www.ycombinator.com/launches/Ojb-narrative-cursor-for-professional-video-editors"
+   ]
+  },
+  {
+   "company": "Rindler",
+   "yc_batch": "F25",
+   "year": 2025,
+   "segment": "B2B",
+   "category": "Deterministic website APIs for AI agents",
+   "plays": [
+    "founder_led_sales",
+    "launch_video_and_x",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Positioned the product around recurring web tasks where agents need reliable website actions, rather than rediscovering a site on each run.",
+    "Asked teams building web-browsing agents to share websites they need agents to use reliably and invited direct feedback."
+   ],
+   "outcome": "The launch describes the product as a work in progress and gives no customer or revenue metrics.",
+   "evidence": "qualitative",
+   "source_urls": [
+    "https://www.ycombinator.com/launches/RHN-rindler-turn-any-website-into-an-api-for-ai-agents",
+    "https://youtu.be/V_nCIxYD-so"
+   ]
+  },
+  {
+   "company": "Zarna",
+   "yc_batch": "F25",
+   "year": 2025,
+   "segment": "B2B",
+   "category": "AI associates for private-capital-market deal teams",
+   "plays": [
+    "founder_led_sales",
+    "launch_video_and_x",
+    "forward_deployed_and_services"
+   ],
+   "tactics": [
+    "Published a detailed YC launch post with a demo video and direct demo-booking call to action.",
+    "Offers forward-deployed engineers embedded with deal teams to configure agents around each firm's history and workflows."
+   ],
+   "outcome": "The founders say that before YC they worked as forward-deployed engineers embedded in a $20 billion private-equity firm, building AI automation across sourcing, diligence, and portfolio management. The source does not state customer traction for Zarna itself.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/zarna"
+   ]
+  },
+  {
+   "company": "Hyprnote",
+   "yc_batch": "S25",
+   "year": 2025,
+   "segment": "Not established in retrieved evidence",
+   "category": "Open-source AI meeting notetaker",
+   "plays": [
+    "open_source_distribution",
+    "community_launches",
+    "pilots_and_pricing"
+   ],
+   "tactics": [
+    "Launched an open-source desktop application for meeting transcription and note-taking through a Launch HN post.",
+    "Launched on Hacker News describing a local, privacy-first product; founders said signups were organic rather than from personal networks, while a commenter challenged that characterization.",
+    "Used a YC Launch page to pitch enterprise data control, open source, and free usage, and explicitly asked for introductions to VPs or Directors in regulated industries.",
+    "Made the product and code publicly available on GitHub and asked users to star the repository.",
+    "Offered the product free forever on the YC Launch page."
+   ],
+   "outcome": "YC batch is S25. The Launch HN snippet contains no reliable numerical user, signup, revenue, or ARR result; it includes a founder statement describing signups as organic, disputed by a commenter. The YC Launch page displays 58, but the retrieved page does not establish that as a user or customer metric. No verified numeric traction figure found.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://daily.dev/posts/launch-hn-hyprnote-yc-s25-an-open-source-ai-meeting-notetaker-ejzizt8uw",
+    "https://www.ycombinator.com/launches/OEu-hyprnote-open-source-ai-notetaker-for-enterprises",
+    "https://news.ycombinator.com/item?id=44725306",
+    "https://github.com/fastrepl/hyprnote"
+   ]
+  },
+  {
+   "company": "RealRoots",
+   "yc_batch": "S25",
+   "year": 2025,
+   "segment": "B2C",
+   "category": "AI-assisted friendship matching and curated in-person experiences",
+   "plays": [
+    "founder_led_sales",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Founder Dorothy Li described a manual-first, AI-next approach to validating and scaling the friendship-matching marketplace.",
+    "The interview summary reports cold DMs used to seed the funnel, with a stated conversion of 11% to paid.",
+    "Launch post asks users to spread the word to women seeking community and share the service with female friends and family"
+   ],
+   "outcome": "YC founder profile says the product was built and scaled to hundreds of thousands of women across the US. A YouTube result describes the company as reaching $9.4M ARR, but that figure was not verified in the retrieved page content.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.youtube.com/watch?v=_h0Iio9iitw",
+    "https://www.therealroots.com/",
+    "https://www.ycombinator.com/companies/realroots",
+    "https://www.ycombinator.com/launches/OCH-realroots-the-irl-friendship-app-for-women"
+   ]
+  },
+  {
+   "company": "stagewise",
+   "yc_batch": "S25",
+   "year": 2025,
+   "segment": "Developer-focused, with business use cases",
+   "category": "Open-source frontend developer tool and coding agent",
+   "plays": [
+    "open_source_distribution",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Released a framework-independent open-source toolbar that lets users click and comment on elements in a local web app; it gathers browser and app metadata to guide agent edits to the codebase. Invited users to its Discord community."
+   ],
+   "outcome": "The YC launch post reported more than 4,800 GitHub stars and 130,000 downloads; the founder profile says the founders previously built open-source AI developer tools with 6,800+ stars.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/stagewise"
+   ]
+  },
+  {
+   "company": "Stellon Labs",
+   "yc_batch": "S25",
+   "year": 2025,
+   "segment": "B2B and developer-focused",
+   "category": "Open-source AI models for edge devices",
+   "plays": [
+    "open_source_distribution",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Released KittenTTS, a tiny open-source text-to-speech model, and invited developers and companies to explore local AI models and custom deployments."
+   ],
+   "outcome": "The company reports 8,000 GitHub stars and 45,000 model downloads within two weeks of launch.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/stellon-labs"
+   ]
+  },
+  {
+   "company": "Browser Use",
+   "yc_batch": "W25",
+   "year": 2025,
+   "segment": "B2B",
+   "category": "Open-source web agents; enables AI to control browsers",
+   "plays": [
+    "open_source_distribution",
+    "community_launches",
+    "launch_video_and_x"
+   ],
+   "tactics": [
+    "Launched the open-source browser-agent project on Hacker News.",
+    "The documented viral trigger was Manus using the tool to click through site menus and complete browser forms; reporting describes this product-use event, not a founder launch post or video.",
+    "Built an initial prototype in four days and launched it on Hacker News; the founders described the response as immediate and overwhelming.",
+    "Kept the open-source project free and MIT-licensed, with support for multiple LLMs, inviting developers to use, customize, and contribute.",
+    "Addressed business automation use cases, including login-protected legacy systems, data extraction, QA testing, and CRM integrations."
+   ],
+   "outcome": "By the March 22, 2025 seed-round announcement, Browser Use reported 50,000 GitHub stars and 15,000+ developers actively using and contributing. It announced a $17 million funding round. The YC profile later reported 110,000+ GitHub stars; the retrieved evidence does not establish user counts, signups, revenue, ARR, launch views, or a detailed sales motion/pricing outcome.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://news.ycombinator.com/item?id=43173378",
+    "https://www.ambitiousxdriven.com/p/building-browser-use-going-through",
+    "https://www.ycombinator.com/companies/browser-use",
+    "https://techcrunch.com/2025/03/13/10-startups-to-watch-from-y-combinators-w25-demo-day/"
+   ]
+  },
+  {
+   "company": "Mastra",
+   "yc_batch": "W25",
+   "year": 2025,
+   "segment": "Developer-focused; documented use is by companies and product developers (B2B-oriented).",
+   "category": "Open-source JavaScript/TypeScript framework and SDK for building AI agents.",
+   "plays": [
+    "open_source_distribution",
+    "community_launches",
+    "launch_video_and_x"
+   ],
+   "tactics": [
+    "Built an open-source JavaScript SDK on top of Vercel’s AI SDK.",
+    "Launched publicly and gained attention on Hacker News and GitHub; the YC company page reports going viral the week before its profile was captured."
+   ],
+   "outcome": "The YC page reports GitHub stars increasing from 1,500 to 7,500 in a week. It says Fireworks AI used Mastra for agentic workflows and that YC companies used it for several workflow and product use cases. In October 2025, the company described itself as the third-fastest-growing JavaScript framework ever after one year of building (October 2024–October 2025). No user, signup, revenue, ARR, or view figures were found in the retrieved sources.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/mastra",
+    "https://mastra.ai/blog/seed-round"
+   ]
+  },
+  {
+   "company": "Onlook",
+   "yc_batch": "W25",
+   "year": 2025,
+   "segment": "Developer and designer-focused",
+   "category": "Open-source visual code editor for designers",
+   "plays": [
+    "open_source_distribution",
+    "community_launches"
+   ],
+   "tactics": [
+    "Launched its open-source visual editor on Hacker News and continued refining the editor based on adoption and contributions.",
+    "Launched as an open-source project and rebuilt the product as an agentic design tool; shared it with the developer/design community through a Launch HN post.",
+    "The founder directly introduced the product and answered questions in the Launch HN discussion."
+   ],
+   "outcome": "YC reports Onlook hit #1 on Hacker News, was the #1 trending GitHub repository twice, and earned over 26,000 GitHub stars. In the Launch HN post, founder Daniel Farrell said over 25,000 designers and developers had supported the project and 100+ had contributed. No signup, revenue, or ARR figure is supported by the retrieved sources.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/onlook",
+    "https://news.ycombinator.com/item?id=40904862",
+    "https://news.ycombinator.com/item?id=50562320",
+    "https://github.com/onlook-dev/onlook/"
+   ]
+  },
+  {
+   "company": "Pickle",
+   "yc_batch": "W25",
+   "year": 2025,
+   "segment": "B2C",
+   "category": "Consumer AI agent network",
+   "plays": [
+    "open_source_distribution",
+    "community_launches",
+    "launch_video_and_x",
+    "short_form_and_creators",
+    "waitlist_and_referrals",
+    "pilots_and_pricing",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Published a viral product demo on X",
+    "Asked users to invite friends and share clips on X, Instagram, and TikTok",
+    "Product-led onboarding: scan a user's face for six seconds to generate a customizable avatar that can appear in calls without the user turning on a camera.",
+    "Use case positioning around Zoom fatigue and people reluctant to appear on camera; YC says founder interviews with 400+ users surfaced this need.",
+    "No specific launch campaign, sales motion, content strategy, open-source tactic, or pricing information was found in the retrieved sources."
+   ],
+   "outcome": "YC confirms the batch as Winter 2025. WOWTALE reported that from May 2025 Pickle added 200 users daily and grew its user base fivefold in a month; roughly 70% of users were in the U.S. and 20% in Europe, and users used avatars about five times weekly. YC says Pickle interviewed over 400 users worldwide after launch. No absolute user total, signups, revenue, ARR, views, or open-source stars were provided in the retrieved sources.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/pickle-2",
+    "https://www.ycombinator.com/launches/MnF-pickle-ai-body-double-for-video-calls",
+    "https://en.wowtale.net/2025/06/05/231265/"
+   ]
+  },
+  {
+   "company": "Sift Dev",
+   "yc_batch": "W25",
+   "year": 2025,
+   "segment": "B2B",
+   "category": "AI-powered observability",
+   "plays": [
+    "community_launches"
+   ],
+   "tactics": [
+    "Published a Launch HN post and described concrete product examples, including anomaly detection in batch jobs and microservices."
+   ],
+   "outcome": "Launch HN post received 82 points and 56 comments.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://news.ycombinator.com/item?id=43334589"
+   ]
+  },
+  {
+   "company": "Swerve",
+   "yc_batch": "W25",
+   "year": 2025,
+   "segment": "B2C",
+   "category": "Consumer AI chat, stories, and video app",
+   "plays": [
+    "launch_video_and_x",
+    "short_form_and_creators",
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Launched an iOS app and explicitly asked users to invite friends, share favorite clips on X, Instagram, and TikTok, and rate the app in the App Store"
+   ],
+   "outcome": null,
+   "evidence": "qualitative",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/swerve",
+    "https://www.ycombinator.com/launches/O58-swerve-snap-ai-videos-with-friends"
+   ]
+  },
+  {
+   "company": "Lantern AI",
+   "yc_batch": "F26",
+   "year": 2026,
+   "segment": "B2B",
+   "category": "Enterprise recruiting platform",
+   "plays": [
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "YC's company profile credits founder Thomas Chan with more than 3 million LinkedIn impressions since YC and lists prior recruiting ventures and sales experience.",
+    "Its launch describes processing more than 2 million candidates for enterprise customers, but does not specify a particular customer-acquisition tactic."
+   ],
+   "outcome": "YC profile reports $1M ARR, 30% month-over-month growth, and 270% net dollar retention; it also reports $80,000 annualized run rate for a related people-search product in 25 days.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/lantern-ai",
+    "https://www.ycombinator.com/launches/WZB-lantern-agentic-recruiting-platform-for-the-future"
+   ]
+  },
+  {
+   "company": "Memory Store",
+   "yc_batch": "P26",
+   "year": 2026,
+   "segment": "B2B",
+   "category": "Shared company memory for teams and AI agents",
+   "plays": [
+    "launch_video_and_x",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Posted a YC launch video introducing a shared company brain for teams and their AI agents."
+   ],
+   "outcome": "The company said the video went viral and reported 90 demo calls booked, 3x revenue in the prior two weeks, and 150+ new waitlist additions. It also said it had begun monetizing three weeks earlier.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.linkedin.com/company/memorystore",
+    "https://www.linkedin.com/posts/ishitajindal_show-one-important-thing-on-an-onboarding-activity-7460115288848580608-Y8ZG",
+    "https://www.ycombinator.com/companies/memory-store",
+    "https://www.youtube.com/watch?v=vncrqtgEPdY"
+   ]
+  },
+  {
+   "company": "Canary",
+   "yc_batch": "W26",
+   "year": 2026,
+   "segment": "B2B",
+   "category": "AI QA agents for testing software changes",
+   "plays": [
+    "community_launches"
+   ],
+   "tactics": [
+    "Launched with a public Hacker News post highlighting a comparative benchmark across 35 real pull requests and linking to the benchmark report."
+   ],
+   "outcome": "The launch post reports Canary led competing models by 11 points over GPT 5.4, 18 over Claude Code Opus 4.6, and 26 over Sonnet 4.6 on benchmark coverage. This is a product benchmark, not customer traction.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://news.ycombinator.com/item?id=47441629"
+   ]
+  },
+  {
+   "company": "General Legal",
+   "yc_batch": "W26",
+   "year": 2026,
+   "segment": "B2B",
+   "category": "Legal",
+   "plays": [
+    "free_tool_or_viral_app"
+   ],
+   "tactics": [
+    "Offered every company its first contract review free through Demo Day; used a YC launch post asking founders to refer other founders."
+   ],
+   "outcome": "More than 20 growth-stage companies moved commercial contracting to the firm after its private preview announcement the previous month.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/general-legal"
+   ]
+  },
+  {
+   "company": "Pocket",
+   "yc_batch": "W26",
+   "year": 2026,
+   "segment": "B2C and B2B",
+   "category": "AI meeting-notetaker hardware and software",
+   "plays": [
+    "waitlist_and_referrals"
+   ],
+   "tactics": [
+    "Launched via a clear product demonstration and direct order link, asked users to share with people who need meeting notes, and invited feedback.",
+    "Offered bulk orders and deployments for teams."
+   ],
+   "outcome": "In its launch post, Pocket reported delivering over 30,000 units in five months, $27 million annualized revenue run rate, and 50% month-over-month growth. Its YC profile says it was scaling in the US and Europe.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/pocket"
+   ]
+  },
+  {
+   "company": "Sitefire",
+   "yc_batch": "W26",
+   "year": 2026,
+   "segment": "B2B",
+   "category": "AI-search visibility platform for brands",
+   "plays": [
+    "community_launches",
+    "founder_content_engine",
+    "ai_search_visibility"
+   ],
+   "tactics": [
+    "Launched on Hacker News and explained its approach to helping brands improve visibility in AI search.",
+    "Uses specific, original, sourced content and has clients review content before publication; says it sometimes delivers the service in an agency-like mode while automating the workflow."
+   ],
+   "outcome": "The founders say some clients use the platform themselves and others receive an agency-like service. No client counts or revenue figures were stated.",
+   "evidence": "qualitative",
+   "source_urls": [
+    "https://news.ycombinator.com/item?id=47457472"
+   ]
+  },
+  {
+   "company": "The Token Company",
+   "yc_batch": "W26",
+   "year": 2026,
+   "segment": "B2B",
+   "category": "LLM input compression API",
+   "plays": [
+    "founder_led_sales"
+   ],
+   "tactics": [
+    "Published a launch post explaining the product and benchmark results, with an explicit call for production-LLM users facing context bloat to email the founder.",
+    "Promoted a drop-in API with integration in minutes."
+   ],
+   "outcome": "The founder’s launch post reports compressing 100,000 tokens in under 100 ms, up to 37% faster end-to-end latency, and an accuracy improvement of 2.7 percentage points on financial QA with up to 20% fewer tokens. No customer or revenue traction was stated.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/the-token-company"
+   ]
+  },
+  {
+   "company": "InstaAgent",
+   "yc_batch": "X26",
+   "year": 2026,
+   "segment": "B2B",
+   "category": "AI-assisted campaign creative and distribution",
+   "plays": [
+    "short_form_and_creators",
+    "forward_deployed_and_services",
+    "founder_content_engine"
+   ],
+   "tactics": [
+    "Creates persona-specific campaign content from a single brief, distributes through paid channels and niche social accounts, then uses performance data to scale winning creatives and replace underperformers.",
+    "Moved from self-serve to an agency model after learning that customers wanted help producing high-quality creatives, not just a tool."
+   ],
+   "outcome": "YC profile and launch post report $1M annual run rate in 10 months.",
+   "evidence": "measured",
+   "source_urls": [
+    "https://www.ycombinator.com/companies/instaagent",
+    "https://www.ycombinator.com/launches/QKB-instaagent-one-marketing-campaign-hundreds-of-personas"
+   ]
+  }
+ ],
+ "frameworks": [
+  {
+   "name": "How to get your first customers",
+   "author": "Gustaf Alströmer, Y Combinator Group Partner",
+   "core_idea": "Founders should sell early: sales conversations teach you who the customer is and what to build. Use hands-on, initially unscalable work rather than assuming mature growth channels will find the first customers.",
+   "steps": [
+    "Make a list of prospective customers.",
+    "Contact them by an appropriate channel, such as email or LinkedIn.",
+    "Schedule and run a demo or meeting.",
+    "Discuss pricing and close the customer.",
+    "Use early customer conversations to learn and refine the product."
+   ],
+   "when_to_use": "At the early stage, when you are moving from talking to users toward finding and charging your first customers.",
+   "example_companies": [
+    "Brex",
+    "Amplitude",
+    "Stripe",
+    "Front",
+    "Airbnb"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/Ip-how-to-get-your-first-customers"
+   ]
+  },
+  {
+   "name": "How to get your first 10 customers",
+   "author": "Max Kolysh, Y Combinator Visiting Partner",
+   "core_idea": "Finding the first customers means identifying actual prospects and starting useful conversations; doing personalized work that won't scale is appropriate when the goal is only the first ten customers.",
+   "steps": [
+    "Identify a target prospect and inspect their product or situation.",
+    "Prepare a specific, useful observation or deliverable tailored to that prospect—for example, app onboarding suggestions or a brief compliance audit note.",
+    "Ask the prospect for a meeting to discuss it.",
+    "Repeat this targeted process to win early customers."
+   ],
+   "when_to_use": "When you know the target customer but need a practical way to reach and engage the first ten.",
+   "example_companies": [],
+   "source_urls": [
+    "https://www.ycombinator.com/library/SF-how-to-get-your-first-10-customers"
+   ]
+  },
+  {
+   "name": "Enterprise sales for founders",
+   "author": "Pete Koomen, Y Combinator Group Partner",
+   "core_idea": "Treat enterprise sales as a funnel: identify promising companies and the people who can buy, create both outbound and inbound paths to meetings, and match the sales approach to how the product is adopted.",
+   "steps": [
+    "Prospect: build a list of companies that may need the product and the specific people who might buy it; use relevant signals to qualify prospects.",
+    "Find the right people and contact information.",
+    "Generate inbound demand as well as doing outreach: launch early and often, publish useful technical content, offer shareable self-serve demos, and answer questions in customer forums.",
+    "Identify whether adoption is bottom-up or requires top-down coordination, and approach the appropriate buyer.",
+    "Present the product and its benefits; choose an initial price and learn from the prospect's reaction, allowing for negotiation."
+   ],
+   "when_to_use": "When founders are selling to businesses, especially where purchase decisions and adoption may involve multiple people or an enterprise sales funnel.",
+   "example_companies": [
+    "Optimizely",
+    "Notion"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/LF-enterprise-sales-for-founders"
+   ]
+  },
+  {
+   "name": "How to launch (again and again)",
+   "author": "Kat Manalac, Y Combinator",
+   "core_idea": "Launch repeatedly instead of treating launch as a one-time event; even before a full launch, put up a simple page that explains the company and gives interested people a way to respond.",
+   "steps": [
+    "Buy a domain and create a basic landing page.",
+    "Include the company name, a short pitch or description, contact information, and a clear call to action.",
+    "Use a call to action such as contacting the company or subscribing for updates.",
+    "Repeat launches as the company develops."
+   ],
+   "when_to_use": "Before a polished product launch or whenever you have a new reason to tell potential users about the company; the page recommends making a basic page promptly.",
+   "example_companies": [
+    "Zn",
+    "Designer School"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/6i-how-to-launch-again-and-again"
+   ]
+  },
+  {
+   "name": "The Sales Playbook for Founders",
+   "author": "Tom Blomfield, YC partner; founder of Monzo and GoCardless",
+   "core_idea": "Run a deliberate sales process that proves measurable customer value through a fast, carefully scoped pilot and converts that evidence into recurring revenue.",
+   "steps": [
+    "State the customer outcome and quantify the value—for example, savings or work handled by the product.",
+    "Design a pilot or proof of concept to test that value, with clear success criteria.",
+    "Optimize for time to first value; get the product working quickly rather than waiting for a full customer-side API integration.",
+    "Use lightweight workarounds during validation, such as spreadsheets or emailed data and results, if they speed up deployment.",
+    "Use pilot results to move toward a paid pilot, an opt-out contract, or a longer-term recurring deal."
+   ],
+   "when_to_use": "When selling a B2B product whose value needs proof before a customer commits, especially when integrations or implementation could delay learning and conversion.",
+   "example_companies": [
+    "Monzo",
+    "GoCardless"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/Mo-the-sales-playbook-for-founders"
+   ]
+  },
+  {
+   "name": "How To Convert Customers With Cold Emails",
+   "author": "Aaron Epstein, YC Group Partner",
+   "core_idea": "Treat cold email as a measurable funnel: work backward from the number of customers needed, write human and relevant messages, and ask for one clear next step.",
+   "steps": [
+    "Estimate the conversion rates from email response to attended demo and from demo to customer.",
+    "Work backward from the customer goal to determine the required number of demos, responses, and emails.",
+    "Use a personal sender name and a short, relevant, non-salesy subject line.",
+    "Make the message specific to the prospect and the reason for reaching out; keep the ask clear.",
+    "End with one concrete call to action, such as replying, starting, or making an introduction."
+   ],
+   "when_to_use": "When a startup needs a repeatable outbound approach to reach initial prospects and book demos, and can estimate its funnel conversion rates.",
+   "example_companies": [
+    "Creative Market"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/LZ-how-to-convert-customers-with-cold-emails"
+   ]
+  },
+  {
+   "name": "How To Price For B2B",
+   "author": "Tom Blomfield, YC partner",
+   "core_idea": "Price in proportion to the value delivered, keep any proof period short and criteria-driven, and differentiate instead of competing in a race to the bottom.",
+   "steps": [
+    "Write down the value equation and have the customer champion challenge its assumptions.",
+    "Price at roughly one-third of the value delivered, leaving the customer most of the value.",
+    "If a pilot is necessary, keep it short—around two to four weeks—and agree on explicit success criteria.",
+    "When confident, consider an annual contract with a 30- or 60-day money-back guarantee and an initial opt-out.",
+    "Avoid direct price wars by choosing a niche, industry, or integration where the product is meaningfully differentiated."
+   ],
+   "when_to_use": "When setting enterprise or B2B pricing, deciding whether to pilot, or responding to competitive pressure; the example specifically discusses a customer-service product for a large company.",
+   "example_companies": [],
+   "source_urls": [
+    "https://www.ycombinator.com/library/LI-how-to-price-for-b2b"
+   ]
+  },
+  {
+   "name": "Launch repeatedly; treat launch as a user-acquisition channel",
+   "author": "Farza Majeed, YC launch-video session (YC Startup Library); exact publication year not established",
+   "core_idea": "The goal of launch content is to acquire users through a repeatable channel, not to collect attention or clout. Repurpose useful videos across platforms and judge them by conversion; evergreen video can keep bringing traffic and may later be used as an ad.",
+   "steps": [
+    "Make a video that clearly shows the product and what it does.",
+    "Publish the same video across relevant platforms and observe where it performs.",
+    "Track conversions and traffic rather than views alone.",
+    "Keep making content in a channel that reliably brings users; consider turning a strong organic video into an ad."
+   ],
+   "when_to_use": "When a product can be demonstrated visually and the team can consistently publish content; particularly useful when social video is a meaningful acquisition channel.",
+   "example_companies": [
+    "Clicky"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/fY-this-is-how-you-should-actually-make-launch-videos"
+   ]
+  },
+  {
+   "name": "Launch (again and again) with staged asks and a referral waitlist",
+   "author": "Kat Manalac, Y Combinator",
+   "core_idea": "A launch can be staged around a clear description and call to action; a waitlist can manage demand while referral incentives encourage people to spread the word.",
+   "steps": [
+    "Prepare a domain and company name, a one-line pitch, a short description, and a clear call to action.",
+    "For a pre-launch, ask visitors to subscribe or register interest.",
+    "If demand exceeds capacity, use a waitlist and let users move up by sharing or promoting the launch.",
+    "For a pre-order campaign, study successful campaigns and plan the campaign and press outreach."
+   ],
+   "when_to_use": "Before a product is ready for broad access, when you want to collect demand, or when you need to control access after a surge of signups.",
+   "example_companies": [
+    "Magic",
+    "Sheertex"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/6i-how-to-launch-again-and-again"
+   ]
+  },
+  {
+   "name": "Launch into communities where you already have access",
+   "author": "Kat Mañalac, Y Combinator Startup School",
+   "core_idea": "Plan launches for relevant online communities, starting with friendly communities that can supply early users and feedback; Hacker News Show HN is one public launch option.",
+   "steps": [
+    "Identify communities you belong to or can credibly participate in.",
+    "Plan a launch for each relevant community rather than relying on one broad public launch.",
+    "Use a friendly community for initial users and feedback when available.",
+    "Consider Hacker News Show HN and other relevant platforms, and participate where your audience already gathers."
+   ],
+   "when_to_use": "At an early stage when you need first users, honest feedback, or a lower-risk launch before a wider public push.",
+   "example_companies": [
+    "Dropbox",
+    "GitLab",
+    "Robinhood",
+    "Replit",
+    "Anja Health"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/Ir-the-best-way-to-launch-your-startup",
+    "https://news.ycombinator.com/"
+   ]
+  },
+  {
+   "name": "Launch quickly, do unscalable work, and learn directly from customers",
+   "author": "Y Combinator; advice illustrated by DoorDash co-founder Stanley Tang and the Airbnb founders",
+   "core_idea": "Release a product with a useful core early, then learn by talking to customers and manually doing work that would not yet scale. Do not invest in scaling before learning what customers need.",
+   "steps": [
+    "Build the smallest product or landing page that tests whether customers have the problem and want the solution.",
+    "Launch quickly instead of waiting for a polished product or full technical infrastructure.",
+    "Get early customers by whatever practical means are available, including manual service.",
+    "Talk to users, iterate on the product, and postpone scaling until there is evidence of demand and retention."
+   ],
+   "when_to_use": "Before product-market fit, when you need to validate demand and discover what to build before investing in automation or scale.",
+   "example_companies": [
+    "DoorDash",
+    "Airbnb",
+    "Twitch"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/4D-yc-s-essential-startup-advice",
+    "https://www.ycombinator.com/library/JL-how-to-start-a-startup-getting-started-getting-press-and-doing-things-that-don-t-scale"
+   ]
+  },
+  {
+   "name": "Build a community before launch through consistent short-form video",
+   "author": "Kathryn Cross, Anja Health founder; referenced in Kat Mañalac’s YC Startup School launch talk",
+   "core_idea": "Use consistent TikTok publishing to build an audience and community ahead of a product launch; the YC talk cites Cross reaching 10,000 followers in a month.",
+   "steps": [
+    "Begin posting short-form videos before the launch.",
+    "Publish consistently and use the content to build a relevant audience and community.",
+    "Use the community as a channel for awareness and early launch feedback."
+   ],
+   "when_to_use": "When the target audience is reachable on short-form video and the product benefits from education, trust, or community formation before launch.",
+   "example_companies": [
+    "Anja Health"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/Ir-the-best-way-to-launch-your-startup",
+    "https://www.ycombinator.com/companies/anja-health"
+   ]
+  },
+  {
+   "name": "Forward-deployed engineering (FDE)",
+   "author": "Bob McGrew, guest on The Lightcone; the retrieved page identifies him as an FDE pioneer at Palantir, not a YC partner.",
+   "core_idea": "Put technical people close to customers to bridge the gap between what the product does and what the customer needs. Learn through hands-on deployments, then make successful outcomes increasingly repeatable and abstract recurring needs into a platform.",
+   "steps": [
+    "Work directly with a customer to understand and solve its concrete problem.",
+    "Deploy hands-on, even if the work does not scale at first.",
+    "Use what was learned to make the same outcome easier to deliver to the next customer.",
+    "Abstract recurring needs into a platform rather than accumulating disconnected custom use cases."
+   ],
+   "when_to_use": "When a valuable customer problem cannot initially be solved off the shelf, and deploying directly with customers can expose reusable product patterns.",
+   "example_companies": [],
+   "source_urls": [
+    "https://www.youtube.com/watch?v=Zyw-YA0k3xo"
+   ]
+  },
+  {
+   "name": "Paid pilots that convert to recurring contracts",
+   "author": "Tom Blomfield, YC partner",
+   "core_idea": "Use a pilot to prove agreed customer value, then make conversion to a longer recurring contract the default rather than requiring a fresh sales process.",
+   "steps": [
+    "Agree with the buyer on success metrics and a value equation, such as savings or revenue uplift.",
+    "Run a pilot that demonstrates value and gives the internal champion evidence for decision-makers.",
+    "Reduce time to first value and provide hands-on support during early deployment.",
+    "Convert a successful pilot into a monthly or annual recurring contract with an initial 30- or 60-day opt-out period."
+   ],
+   "when_to_use": "For cautious B2B buyers who need proof of value before committing to a recurring contract.",
+   "example_companies": [],
+   "source_urls": [
+    "https://www.youtube.com/watch?v=DH7REvnQ1y4"
+   ]
+  },
+  {
+   "name": "AI-native services: compete with labor spend, price on value",
+   "author": "YC Startup Library, How to Build an AI-Native Services Company; individual author not established in retrieved page content.",
+   "core_idea": "Position AI-enabled delivery against the cost of labor, not merely against software, and price based on the value or completed work delivered. The model aims for lower delivery costs and better gross margins as the product improves.",
+   "steps": [
+    "Choose a service where AI can do meaningful work and identify the customer and problem.",
+    "Build the product to deliver the service and iterate quickly.",
+    "Consider per-unit pricing or outcome-based pricing.",
+    "Price on value; avoid cost-plus pricing and simply undercutting incumbents.",
+    "Improve the product so cost of goods sold falls as delivery scales."
+   ],
+   "when_to_use": "When the buyer currently pays internal or outsourced labor to perform a service AI can deliver or substantially automate.",
+   "example_companies": [
+    "Panacea"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/Rk-how-to-build-an-ai-native-services-company"
+   ]
+  },
+  {
+   "name": "Go deep and vertical on a concrete problem",
+   "author": "Diana Hu, YC partner, in The Truth About Building AI Startups Today (Lightcone Podcast)",
+   "core_idea": "Build for a specific vertical and solve a concrete problem rather than chasing broad, shiny ideas that attract many founders but may be startup “tarpits.”",
+   "steps": [
+    "Identify a specific domain and a concrete problem within it.",
+    "Go deep enough to understand the domain and its data or workflow.",
+    "Test whether the solution addresses a real problem rather than merely a popular-sounding idea.",
+    "Use customer and market evidence to refine or pivot toward a more compelling use case."
+   ],
+   "when_to_use": "When selecting or refining an AI startup idea, especially when a broad idea is crowded or looks attractive without evidence of a real, solvable customer need.",
+   "example_companies": [
+    "Sweetspot"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/Kb-the-truth-about-building-ai-startups-today-lightcone-podcast-ep-1"
+   ]
+  },
+  {
+   "name": "Launch through communities and make the product easy to understand",
+   "author": "Kat Manalac, Y Combinator",
+   "core_idea": "Explain the product in a short, clear way, give interested users a simple call to action, and launch within communities where you can reach early users and get feedback.",
+   "steps": [
+    "Describe the product plainly; use an “X for Y” analogy only if it communicates the idea quickly.",
+    "Create a basic landing page with a domain, company name, short description, and call to action such as a waitlist or contact link.",
+    "Identify online communities you are part of and plan a launch for each; use a friendly community to gather early users and feedback."
+   ],
+   "when_to_use": "At launch and when you need an inexpensive, low-risk way to find initial users and learn from them.",
+   "example_companies": [
+    "HarkAlive",
+    "Lara"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/Ir-the-best-way-to-launch-your-startup"
+   ]
+  },
+  {
+   "name": "Learn from customers by spending time with them",
+   "author": "Michael Seibel and Dalton Caldwell, Y Combinator",
+   "core_idea": "Direct engagement with users can reveal concrete problems and opportunities for product improvements that founders may otherwise miss.",
+   "steps": [
+    "Spend real time with users and examine how they use the product.",
+    "Look for specific friction or unmet needs in their experience.",
+    "Help users solve a discovered problem directly, then consider whether that help should become part of the product or service."
+   ],
+   "when_to_use": "When you need to understand user needs, uncover product opportunities, or find ways to improve growth through a better user experience.",
+   "example_companies": [
+    "Airbnb"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/IP-dalton-michael-secrets-you-can-learn-from-your-customers"
+   ]
+  },
+  {
+   "name": "Launch repeatedly, starting with a simple “silent launch”",
+   "author": "Kat Manalac, Y Combinator",
+   "core_idea": "Launching is not a one-time event: begin with a simple way for people to find and contact you, then launch through relevant channels and repeat.",
+   "steps": [
+    "Put up a simple page with your domain, company name, one-line pitch or short description, contact information, and a call to action.",
+    "Collect early interest with a waitlist, newsletter signup, or pre-launch tool.",
+    "Consider channels such as social media and relevant industry or trade blogs.",
+    "Repeat launches rather than treating the initial launch as the only opportunity."
+   ],
+   "when_to_use": "Before the product is fully launched and as you continue to reach new audiences or build awareness.",
+   "example_companies": [
+    "Joy"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/6i-how-to-launch-again-and-again"
+   ]
+  },
+  {
+   "name": "Measure retention, then scale through product improvements and growth channels",
+   "author": "Gustaf Alström, Y Combinator",
+   "core_idea": "Retention is the strongest measure of product-market fit; once users repeatedly stay, growth can come from improving the product funnel and using channels such as referrals.",
+   "steps": [
+    "Measure whether users continue using the product over time; do not rely on registrations, visitors, or conversion rate alone as proof of product-market fit.",
+    "Find the retained cohort and understand whether the product is consistently valuable to them.",
+    "Improve product flows and conversion with product, design, engineering, and data work.",
+    "When word of mouth is already strong, amplify it with a referral program, potentially using incentives for both the referrer and the new user."
+   ],
+   "when_to_use": "Use retention to evaluate product-market fit; scale growth efforts once users demonstrate ongoing use and you have a promising channel or product funnel to improve.",
+   "example_companies": [
+    "DoorDash",
+    "GitHub",
+    "Airbnb"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/6k-growth-for-startups"
+   ]
+  },
+  {
+   "name": "YC launch-video approach",
+   "author": "Y Combinator, featuring Farza Majeed and Aaron Epstein",
+   "core_idea": "Treat launches as repeatable product demos aimed at getting real users, not as one-off publicity stunts. Work out how to communicate the feature—including the opening hook—while building it; show the process and product in a direct, human way.",
+   "steps": [
+    "Choose a real product moment or feature and decide what makes it interesting before recording; think through the hook and caption early.",
+    "Open with a concrete attention-getter, then briefly say who you are, what is happening, and what you are building.",
+    "Show the product working, with clear beats: establish the hook, demonstrate the interaction, and keep talking over the demo when useful.",
+    "Make the demo understandable and watchable; the example uses a “no hands” opening, then a product interaction and music lowered under narration.",
+    "Post consistently and learn from response: YC suggests trying one video a day for 30 days, then using stronger-performing videos to guide the next ones."
+   ],
+   "when_to_use": "For recurring product-feature demos and launches where the goal is to find users through a repeatable channel. The retrieved YC guidance does not prescribe a fixed video duration.",
+   "example_companies": [
+    "Hey Clicky"
+   ],
+   "source_urls": [
+    "https://www.ycombinator.com/library/fY-this-is-how-you-should-actually-make-launch-videos",
+    "https://www.youtube.com/watch?v=v12aSIZIXUs"
+   ]
+  },
+  {
+   "name": "Launch HN post guidance",
+   "author": "Hacker News Launch HN Instructions",
+   "core_idea": "Write as a founder talking plainly and personally to technically curious peers: clearly explain the product, the problem and its origin, and what is technically different; make the product accessible and invite useful feedback rather than selling.",
+   "steps": [
+    "For YC startups, follow the curated Launch HN process and use the required title format: “Launch HN: <company name> (YC batch) - <neutral, factual tagline>”; title limit is 80 characters.",
+    "Lead with a clear sentence explaining what the company does; introduce yourselves and explain the problem and why it matters.",
+    "Give the backstory of how you encountered the problem and chose to work on it.",
+    "Explain the solution and what is different, with technical detail; integrate details into prose rather than listing features, and explain jargon.",
+    "Say how the company makes money or what it is considering, if known.",
+    "Ensure readers can try and explore the product; remove signup barriers for launch day, make pricing transparent, and use a demo or video if access is not possible.",
+    "End with a warm, open-ended invitation for feedback; respond promptly, factually, and humbly to comments.",
+    "Avoid marketing/PR language, superlatives, investor pitch language, booster comments, and defensiveness. YC companies get one Launch HN; coordinate timing with the HN team."
+   ],
+   "when_to_use": "For a YC company’s curated Launch HN, or as writing guidance for a Show HN post. Particularly useful when a technical audience can evaluate the product directly.",
+   "example_companies": [
+    "Pythagora"
+   ],
+   "source_urls": [
+    "https://news.ycombinator.com/yli.html",
+    "https://www.ycombinator.com/launches/KZG-pythagora-first-complete-ai-developer-that-builds-apps-by-talking-to-you"
+   ]
+  }
+ ]
+}

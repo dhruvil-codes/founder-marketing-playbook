@@ -1,6 +1,6 @@
 ---
 name: ai-marketing-os-setup
-description: "Scaffolds the 3-layer AI Marketing Operating System inside any repo: 7 portable business context Markdown files (+ decisions.md), our empirical founder-marketing-playbook skill & dataset, Corey Haines' 53 specialist marketingskills, and a Friday weekly metrics review loop."
+description: "Scaffolds the 3-layer AI Marketing Operating System inside any repo: 7 portable business context Markdown files (+ decisions.md), the founder-marketing-playbook skills and dataset, live web data through the Context.dev MCP, and a Friday weekly metrics review loop."
 ---
 
 # AI Marketing Operating System Setup
@@ -18,22 +18,22 @@ Create a `marketing/` (or `context/`) folder in the project repo, copying the st
 7. `experiments.md` — active tests, hypotheses, results, winners, kills
 8. `decisions.md` — log of *why* campaigns, channels, or copy angles were approved or rejected
 
-## Layer 2: Empirical Decision Layer (founder-marketing-playbook skills)
-Install the six skills from this repo (`npx skills add dhruvil-codes/founder-marketing-playbook`). The bundled `data/` folders (`stats.json`, `stories.json`, `x_algorithm_and_formats.json`) ground every plan in documented founder benchmarks, `$0-$30K/mo` pricing bands, outlier multiple rules, and live `xai-org/x-algorithm` weights.
+## Layer 2: Decision layer (this skill pack)
+Install the pack with `npx skills add dhruvil-codes/founder-marketing-playbook`. The bundled `data/` folders (`stats.json`, `stories.json`, `x_algorithm_and_formats.json`, `yc_gtm.json`) ground every plan in documented founder benchmarks, YC company go-to-market patterns, `$0-$30K/mo` pricing bands, outlier multiple rules, and live `xai-org/x-algorithm` weights.
 
-## Layer 3: 53 Specialist Execution Skills
-Install Corey Haines' MIT-licensed library in one command:
+## Layer 3: Specialist skills + live web data
+Route each job to the matching skill in this pack:
+- Channel choice and budget: `channel-stack-and-budget`
+- Onboarding, landing-page, and raw-proof fixes: `capture-bridge-and-cro`
+- Hooks, short-form scripts, and content formats: `outlier-content-engine`
+- X posts and X Articles: `x-algorithm-post-scorer`
+- First customers, founder-led sales, launches, and YC-style GTM: `yc-gtm-playbook`
+
+Give the agent live web data with the Context.dev MCP server so it can check competitors, pricing pages, communities, and platform docs before it writes anything. Web search and scraping work with no API key:
 
 ```bash
-npx skills add coreyhaines31/marketingskills
+claude mcp add --transport http --scope user context https://mcp.context.dev/mcp
 ```
-
-Route specialist tasks to the right module:
-- CRO & retention: `cro`, `signup`, `onboarding`, `paywalls`, `churn-prevention`
-- Search & ASO: `seo-audit`, `ai-seo`, `programmatic-seo`, `aso`, `free-tools`
-- Copy & outbound: `copywriting`, `copy-editing`, `cold-email`, `emails`
-- Paid & measurement: `ads`, `ad-creative`, `ab-testing`, `analytics`, `attribution`
-- GTM & launch: `launch`, `pricing`, `competitors`, `directory-submissions`, `co-marketing`
 
 ## The Friday Weekly Loop (20 Minutes)
 1. Pull real numbers (signups, activation %, CAC, LTV, top 3 posts/pages).

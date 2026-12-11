@@ -1,6 +1,6 @@
 ---
 name: x-algorithm-post-scorer
-description: "Drafts, rewrites, and scores X posts and X Articles against live xai-org/x-algorithm weights (Dec 2026), the <50K Cold Start lift, 60/30/10 funnel balance, and 1,209 build-in-public format multiples from data/x_algorithm_and_formats.json."
+description: "Drafts, rewrites, and scores X posts and X Articles against live xai-org/x-algorithm weights (Dec 2026), the <50K Cold Start lift, 60/30/10 funnel balance, and build-in-public format multiples from data/x_algorithm_and_formats.json."
 ---
 
 # X Algorithm Post & Article Scorer
@@ -13,7 +13,7 @@ Always read `data/x_algorithm_and_formats.json` in this skill's folder before sc
 - **Anti-gaming (`scoring.rs`):** Direct navigation links from engagement pods carry **0 ranking weight**.
 - **Cold Start Small Account Boost:** Accounts with `<50K` followers, `<200` views, and posts `<2 hours` old get lifted toward **Slot 15** in viewers' For You feeds. Stay active in replies during the first 2 hours.
 
-## Empirical Format Multiples (1,209 Build-in-Public Posts)
+## Empirical Format Multiples (Build-in-Public Posts)
 - **System map / architecture diagram:** `4.87x` median (targets `+20.0` copy-link share)
 - **Launch post + 25-45s zoomed demo starting on the outcome:** `2.62x`
 - **Reply-gate backed by a real repo, tool, or dataset:** `2.03x`

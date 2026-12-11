@@ -1,6 +1,6 @@
 ---
 name: founder-marketing-playbook
-description: "Empirical marketing orchestrator for AI coding agents. Audits product context and conversion leaks, picks a 2-channel stack across all 9 platforms with real 2026 cost bands ($0 to $30K/mo), applies outlier multiple math (100/0 -> 80/20) and The Capture Bridge, scores X drafts against live xai-org/x-algorithm weights, and routes deep execution to coreyhaines31/marketingskills."
+description: "Empirical marketing orchestrator for AI coding agents. Audits product context and conversion leaks, picks a 2-channel stack across all 9 platforms with real 2026 cost bands ($0 to $30K/mo), applies outlier multiple math (100/0 -> 80/20) and The Capture Bridge, scores X drafts against live xai-org/x-algorithm weights, applies YC company go-to-market patterns, and routes execution to the specialist skills in this pack."
 ---
 
 # Founder Marketing Playbook
@@ -20,7 +20,8 @@ Ground every recommendation in the bundled dataset in this skill's `data/` folde
 2. **Fix activation before buying clicks (`capture-bridge-and-cro` skill):** Flag the top 2 onboarding and raw-proof fixes (`18.2%` of growing startups unlocked their biggest jump here) and define The Capture Bridge (one free tool, checklist, or dataset turning rented feed views into an owned email list).
 3. **Pick a 2-channel stack and real budget (`channel-stack-and-budget` skill):** Pick 1 fast-feedback lever and 1 compounding engine (`77.3%` run 2+ channels) matched to the founder's real cash tier (`$0`, `$200-$1.5K/mo`, `$3K-$6K/mo`, or `$20K+/mo`). Avoid the Slow + Rented trap and run The Partner Test before creator deals.
 4. **Build repeatable attention (`outlier-content-engine` and `x-algorithm-post-scorer` skills):** Apply Outlier Multiple math (`0.9x` skip vs. `100x` copy, `100/0 -> 80/20` split) and score every X draft against live `xai-org/x-algorithm` weights (`+20.0` copy-link share, `+20.0` mutual reply, `<50K` 2-hour Cold Start lift to ~Slot 15).
-5. **Delegate specialist execution:** Pair this decision layer with Corey Haines' 53 open-source skills (`npx skills add coreyhaines31/marketingskills`): `cro`, `signup`, `onboarding`, `paywalls`, `seo-audit`, `ai-seo`, `programmatic-seo`, `aso`, `free-tools`, `copywriting`, `cold-email`, `emails`, `ads`, `ad-creative`, `analytics`, `pricing`, `launch`.
+5. **First customers and launches (`yc-gtm-playbook` skill):** For B2B and dev tools, run founder-led sales and design partners first; for any product, plan the launch as a repeated sequence rather than one day. Match the plan to documented YC company patterns in that skill's `data/yc_gtm.json`.
+6. **Check the live web:** If the Context.dev MCP server is connected, research competitors, pricing pages, and active communities before writing the plan.
 
 ## Reference: Conversion audit (run before any paid spend)
 
@@ -63,4 +64,4 @@ Always return a concise, executable plan:
 2. 2-channel stack, access path (Build / Partner / Pay / Acquire), and exact monthly budget
 3. The Capture Bridge free asset
 4. First 5 platform-native assets (scored against outlier math and live X weights)
-5. Recommended `coreyhaines31/marketingskills` modules and Friday weekly metrics loop
+5. Which skills in this pack to run next, and the Friday weekly metrics loop
